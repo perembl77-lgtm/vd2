@@ -598,6 +598,105 @@ b.red{color:#d23a2a}
  .grade .btn{flex:1 1 0;padding:10px 6px;font-size:14px}
 }
 @supports not (background:color-mix(in srgb,red,blue)){@media(max-width:860px){.grade{background:var(--bg)}}}
+/* ═════════ v14 · ESQUEMES ═════════ */
+.bottom a{font-size:11.5px}.bottom a .ni{width:min(58px,12.5vw)}
+.esq-hub{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px;margin-top:6px}
+.esq-tile{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;color:inherit;text-decoration:none;box-shadow:var(--sh);transition:transform .25s cubic-bezier(.3,1.4,.5,1),box-shadow .25s,border-color .2s}
+.esq-tile:hover{transform:translateY(-3px);border-color:var(--teal2);box-shadow:0 2px 4px rgb(0 0 0/.06),0 18px 40px -16px hsl(var(--h) var(--s) 24%/.45)}
+.esq-tile:active{transform:scale(.985)}
+.esq-art{position:relative;height:178px;background:radial-gradient(120% 90% at 20% 0%,rgb(255 255 255/.22),transparent 55%),linear-gradient(135deg,var(--teal) 0%,var(--teald) 100%);overflow:hidden}
+.esq-art::after{content:"";position:absolute;inset:auto -10% -60% -10%;height:90%;background:radial-gradient(closest-side,rgb(255 255 255/.18),transparent)}
+.esq-art img{position:absolute;top:22px;width:128px;height:128px;border-radius:20px;background:var(--imgbg);box-shadow:0 10px 24px -8px rgb(0 0 0/.45),0 0 0 3px rgb(255 255 255/.85);transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+.esq-art .a0{left:calc(50% - 150px);transform:rotate(-11deg) translateY(10px)}.esq-art .a1{left:calc(50% - 64px);z-index:2;transform:translateY(-2px)}.esq-art .a2{left:calc(50% + 22px);transform:rotate(11deg) translateY(10px)}
+.esq-tile:hover .a0{transform:rotate(-16deg) translate(-10px,6px)}.esq-tile:hover .a2{transform:rotate(16deg) translate(10px,6px)}.esq-tile:hover .a1{transform:translateY(-8px) scale(1.04)}
+.esq-tt{display:flex;flex-direction:column;gap:6px;padding:16px 54px 18px 20px}.esq-tt>b{font:600 22px Lexend,sans-serif}.esq-tt small{color:var(--mute);font-size:14.5px;line-height:1.35}
+.esq-tt .tag{align-self:flex-start}.esq-tt .progressline{margin-top:6px}.esq-tt .esq-pp{font-size:13px}
+.esq-go{position:absolute;right:16px;bottom:22px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--coral);color:#fff;font-size:22px;line-height:1;padding-bottom:2px;transition:transform .25s}
+.esq-tile:hover .esq-go{transform:translateX(3px)}
+.esq-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:200px;border:2px dashed var(--line);border-radius:24px;color:var(--mute);text-align:center;padding:20px}
+.esq-soon b{font:600 16px Lexend,sans-serif;color:var(--ink);opacity:.75}.esq-soon small{font-size:13.5px}
+.esq-plus{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:var(--bg2);font:300 28px Lexend,sans-serif;color:var(--teal2)}
+/* esquema de músculs */
+.eq-wrap{--eo:var(--teal2);--ei:var(--coral);--ea:var(--mid);--en:#6a4cc2}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .eq-wrap{--en:#b9a3ff}}:root[data-theme=dark] .eq-wrap{--en:#b9a3ff}
+.eq-side{display:flex;flex-direction:column;gap:14px;margin-bottom:6px}
+.eq-hero{display:flex;align-items:center;gap:14px;background:linear-gradient(120deg,var(--teal),var(--teald));color:#fff;border-radius:20px;padding:12px 16px}
+.eq-hero b{display:block;font:600 18px Lexend,sans-serif}.eq-hero small{color:var(--onp);font-size:13.5px}
+.eq-ring{flex:none}.eq-ring circle{fill:none;stroke-width:7}.eq-ring .bg{stroke:rgb(255 255 255/.22)}.eq-ring .fg{stroke:#ffd2b8;stroke-linecap:round;transition:stroke-dashoffset .7s cubic-bezier(.3,.8,.3,1)}
+.eq-map{display:none}.eq-legend{display:none;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute)}
+.eq-legend span{display:inline-flex;align-items:center;gap:6px}.eq-legend i{width:10px;height:10px;border-radius:50%}
+.eq-legend .o i{background:var(--eo)}.eq-legend .i i{background:var(--ei)}.eq-legend .a i{background:var(--ea)}.eq-legend .n i{background:var(--en)}
+@media (min-width:1000px){
+ .eq-wrap{display:grid;grid-template-columns:290px minmax(0,1fr);gap:30px;align-items:start}
+ .eq-side{position:sticky;top:16px}.eq-map,.eq-legend{display:flex}.eq-map{justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:8px 4px}
+ .eq-map svg{width:100%;max-height:360px}
+}
+.eq-tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:4px}.eq-search{flex:1 1 100%}.eq-search input{margin:0}
+.eq-tools select{flex:1 1 230px;width:auto;height:46px}
+.eq-btns{display:flex;flex-wrap:wrap;gap:6px}.eq-btns .btn{padding:6px 11px}.eq-btns .ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+
+.eq-tg[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.eq-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:10px -4px 16px;padding:2px 4px;scroll-snap-type:x proximity}.eq-chips::-webkit-scrollbar{display:none}
+.eq-chips .chip{flex:none;scroll-snap-align:start}.eq-chips .chip small{font-size:11.5px;opacity:.72;margin-left:2px}
+@media (min-width:1000px){.eq-chips{flex-wrap:wrap;overflow:visible}}
+.eq-grp>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:6px 0 12px}.eq-grp>header h2{margin:0;font-size:22px}.eq-grp>header small{color:var(--mute);font-size:14px}
+.eq-list.rev::before{content:"🙈 Mode repàs: toca cada casella per descobrir-la";display:block;background:var(--tealbg);color:var(--teal2);border-radius:12px;padding:9px 14px;margin-bottom:12px;font:500 14px Lexend,sans-serif}
+.eq-card{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:10px;transition:border-color .2s,box-shadow .25s}
+.eq-card[open]{border-color:var(--teal2);box-shadow:var(--sh)}
+.eq-card>summary{display:flex;align-items:center;gap:12px;padding:9px 14px 9px 9px;list-style:none;cursor:pointer;border-radius:18px}
+.eq-card>summary::-webkit-details-marker{display:none}.eq-card>summary:hover{background:var(--bg2)}
+.eq-th{flex:none;width:56px;height:56px;border-radius:14px;background:var(--imgbg);overflow:hidden}.eq-th img{width:100%;height:100%;object-fit:cover;display:block}
+.eq-nm{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}.eq-nm b{font:600 16.5px Lexend,sans-serif}
+.eq-nm small{color:var(--mute);font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.eq-card[open] .eq-nm small{opacity:0;height:0}
+.eq-flag{flex:none;width:22px;height:22px;display:grid;place-items:center;border-radius:50%;background:var(--midbg);color:var(--mid);font:700 13px Lexend,sans-serif}
+.eq-ok{flex:none;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;border:2px solid var(--line);color:transparent;font-size:14px;font-weight:700;transition:background .25s,border-color .25s,color .25s,transform .3s cubic-bezier(.3,1.8,.5,1)}
+.eq-card.known .eq-ok{background:var(--good);border-color:var(--good);color:#fff;transform:scale(1.08)}
+.eq-chev{flex:none;width:9px;height:9px;border-right:2.5px solid var(--mute);border-bottom:2.5px solid var(--mute);transform:rotate(45deg) translateY(-3px);transition:transform .25s;margin:0 4px}
+.eq-card[open]>summary .eq-chev{transform:rotate(225deg) translate(-2px,-1px);border-color:var(--coral)}
+.eq-in{padding:4px 14px 16px;container-type:inline-size}
+.eq-card[open] .eq-in{animation:eqIn .35s cubic-bezier(.2,.8,.3,1)}
+@keyframes eqIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.eq-grid{display:grid;gap:14px}
+@container (min-width:600px){.eq-grid{grid-template-columns:minmax(170px,230px) minmax(0,1fr);align-items:start}}
+.eq-fig{position:relative;margin:0 auto;width:100%;max-width:260px}.eq-fig img{display:block;width:100%;border-radius:18px;background:var(--imgbg);cursor:zoom-in}
+.eq-fig .zhint{position:absolute;top:8px;right:8px;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:rgb(255 255 255/.85);color:var(--teal);font-size:15px;pointer-events:none;box-shadow:0 1px 4px rgb(0 0 0/.15)}
+.eq-fig figcaption{text-align:center;font-size:12.5px;color:var(--mute);margin-top:6px}
+.eq-rows{display:grid;gap:8px}
+.eq-row{--c:var(--eo);display:grid;grid-template-columns:1fr;gap:3px;background:var(--bg2);border-radius:14px;padding:9px 12px 10px;border-left:4px solid var(--c)}
+.eq-row.i{--c:var(--ei)}.eq-row.a{--c:var(--ea)}.eq-row.n{--c:var(--en)}
+@container (min-width:480px){.eq-row{grid-template-columns:96px minmax(0,1fr);gap:10px}}
+.eq-k{display:flex;align-items:center;gap:7px;font:600 13px Lexend,sans-serif;color:var(--c);padding-top:2px}.eq-k i{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
+.eq-v{list-style:none;margin:0;padding:0;font-size:15.5px;line-height:1.45;border-radius:8px;outline-offset:3px}
+.eq-v li+li{margin-top:5px}
+.eq-v li:only-child{padding-left:0}.eq-v li{position:relative;padding-left:12px}.eq-v li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--c);opacity:.6}.eq-v li:only-child::before{display:none}
+.eq-lab{display:inline-block;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c);padding:0 7px;border-radius:7px;font:600 12.5px/1.6 Lexend,sans-serif;margin-right:2px}
+abbr[data-t]{text-decoration:none;border-bottom:1.5px dotted color-mix(in srgb,currentColor 55%,transparent);cursor:help}
+abbr[data-t].on::after{content:attr(data-t);display:inline;margin-left:5px;padding:1px 7px;border-radius:7px;background:var(--peach);color:var(--peachink);font-size:.86em;font-weight:500;border:0}
+/* mode repàs i «a l'atzar» */
+.eq-list.rev .eq-v:not(.shown),.eq-card.quiz .eq-v:not(.shown){position:relative;cursor:pointer;user-select:none;color:transparent;text-shadow:0 0 9px color-mix(in srgb,var(--ink) 45%,transparent);min-height:26px}
+.eq-list.rev .eq-v:not(.shown) *,.eq-card.quiz .eq-v:not(.shown) *{color:transparent;border-color:transparent;background:transparent}
+.eq-list.rev .eq-v:not(.shown)::after,.eq-card.quiz .eq-v:not(.shown)::after{content:"Toca per veure";position:absolute;inset:0;display:grid;place-items:center;color:var(--c);font:600 13px Lexend,sans-serif;text-shadow:none;background:color-mix(in srgb,var(--c) 7%,transparent);border-radius:8px;border:1.5px dashed color-mix(in srgb,var(--c) 45%,transparent)}
+.eq-v.shown{animation:eqShow .4s ease}
+@keyframes eqShow{from{filter:blur(6px);opacity:.3}to{filter:none;opacity:1}}
+.eq-list.rev .eq-card:not(.allshown) :is(.eq-note.ull,.eq-more),.eq-card.quiz:not(.allshown) :is(.eq-note.ull,.eq-more){display:none}
+.eq-note{display:flex;flex-direction:column;gap:2px;padding:10px 14px;border-radius:14px;margin-top:10px;font-size:15px;line-height:1.45}
+.eq-note b{font:600 13px Lexend,sans-serif}
+.eq-note.ull{background:var(--midbg);color:var(--ink);border:1px solid color-mix(in srgb,var(--mid) 35%,transparent)}.eq-note.ull b{color:var(--mid)}.eq-note.ull b::before{content:"⚠️ "}
+.eq-note.bib{background:var(--tealbg)}.eq-note.bib b{color:var(--teal2)}.eq-note.bib b::before{content:"📚 "}
+.eq-note.cli{background:var(--peach);color:var(--peachink)}.eq-note.cli b::before{content:"💡 "}
+.eq-more{margin-top:10px}.eq-more>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font:600 14px Lexend,sans-serif;color:var(--teal2);padding:6px 0}
+.eq-more>summary::-webkit-details-marker{display:none}.eq-more>summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--tealbg);font-size:16px;transition:transform .25s}
+.eq-more[open]>summary::before{content:"−"}.eq-more .eq-note:first-of-type{margin-top:4px}
+.eq-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.eq-extra{border:1.5px dashed var(--line);border-radius:18px;padding:2px 10px;margin:14px 0 22px}
+.eq-extra>summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;padding:12px 6px}.eq-extra>summary::-webkit-details-marker{display:none}
+.eq-extra>summary b{font:600 15.5px Lexend,sans-serif;display:flex;justify-content:space-between;align-items:center}.eq-extra>summary b::after{content:"+";color:var(--coral);font-size:22px}
+.eq-extra[open]>summary b::after{content:"−"}.eq-extra>summary small{color:var(--mute);font-size:13.5px}
+.eq-extra .eq-card{background:var(--bg2)}.eq-extra .eq-card .eq-row{background:var(--card)}
+@media (prefers-reduced-motion:reduce){.esq-tile,.esq-art img,.eq-ok,.eq-chev{transition:none}}
+.eq-card{scroll-margin-top:84px}@media (min-width:1000px){.eq-card{scroll-margin-top:16px}}
+.eq-list.rev .eq-v:not(.shown) li::before,.eq-card.quiz .eq-v:not(.shown) li::before{opacity:0}
 
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -611,8 +710,8 @@ b.red{color:#d23a2a}
  </div>
 </div>
 <nav class="nav bottom" aria-label="Navegació"></nav>
-<script>window.__SW__ = true; window.__VD2_BUILD__ = 131; window.__VD2_VER__ = "13.1"; window.__VD2_OTA__ = "https://perembl77-lgtm.github.io/vd2/"; window.__VD2_NOTES__ = ["Logo nou! 🎉", "Primera actualització automàtica: ja no cal reinstal·lar res"];</script>
-<script type="text/plain" id="vd2app">const IMG = {"acp":"img/acp.webp","add_pol":"img/add_pol.webp","adductors":"img/adductors.webp","alp":"img/alp.webp","anconi":"img/anconi.webp","biceps":"img/biceps.webp","biceps_fem":"img/biceps_fem.webp","braquial":"img/braquial.webp","braquiorad":"img/braquiorad.webp","delt_ant":"img/delt_ant.webp","delt_mig":"img/delt_mig.webp","delt_post":"img/delt_post.webp","dorsal":"img/dorsal.webp","ecc":"img/ecc.webp","ecd":"img/ecd.webp","ecd_peu":"img/ecd_peu.webp","ecom":"img/ecom.webp","ecp":"img/ecp.webp","edm":"img/edm.webp","eld":"img/eld.webp","elev_esc":"img/elev_esc.webp","elh":"img/elh.webp","elp":"img/elp.webp","ercc":"img/ercc.webp","erector":"img/erector.webp","erlc":"img/erlc.webp","ext_index":"img/ext_index.webp","fc5":"img/fc5.webp","fcc":"img/fcc.webp","fch":"img/fch.webp","fcp":"img/fcp.webp","fld":"img/fld.webp","flh":"img/flh.webp","flp":"img/flp.webp","fpd":"img/fpd.webp","frc":"img/frc.webp","fsd":"img/fsd.webp","gastro":"img/gastro.webp","gl_maj":"img/gl_maj.webp","gl_men":"img/gl_men.webp","gl_mig":"img/gl_mig.webp","infra":"img/infra.webp","llarg_cap":"img/llarg_cap.webp","llarg_coll":"img/llarg_coll.webp","multifids":"img/multifids.webp","oblic_ext":"img/oblic_ext.webp","oblic_int":"img/oblic_int.webp","opon5":"img/opon5.webp","opon_pol":"img/opon_pol.webp","palmar_ll":"img/palmar_ll.webp","pect_maj":"img/pect_maj.webp","pect_men":"img/pect_men.webp","per_ant":"img/per_ant.webp","per_curt":"img/per_curt.webp","per_llarg":"img/per_llarg.webp","piriforme":"img/piriforme.webp","pron_quad":"img/pron_quad.webp","pron_rodo":"img/pron_rodo.webp","psoes":"img/psoes.webp","quad_lumb":"img/quad_lumb.webp","recte_abd":"img/recte_abd.webp","recte_ant":"img/recte_ant.webp","rodo_maj":"img/rodo_maj.webp","rodo_men":"img/rodo_men.webp","romb":"img/romb.webp","sartori":"img/sartori.webp","semiesp_cap":"img/semiesp_cap.webp","semimemb":"img/semimemb.webp","semitend":"img/semitend.webp","serrat":"img/serrat.webp","soli":"img/soli.webp","subesc":"img/subesc.webp","suboccip":"img/suboccip.webp","supinador":"img/supinador.webp","supra":"img/supra.webp","tfl":"img/tfl.webp","tib_ant":"img/tib_ant.webp","tib_post":"img/tib_post.webp","transvers":"img/transvers.webp","trap_inf":"img/trap_inf.webp","trap_mig":"img/trap_mig.webp","trap_sup":"img/trap_sup.webp","triceps":"img/triceps.webp","vastos":"img/vastos.webp"};
+<script>window.__SW__ = true; window.__VD2_BUILD__ = 140; window.__VD2_VER__ = "14.0"; window.__VD2_OTA__ = "https://perembl77-lgtm.github.io/vd2/"; window.__VD2_NOTES__ = ["Nova secció Esquemes: músculs amb origen, inserció, acció i imatge 3D", "Mode repàs, cerca per acció i «Me'l sé» per portar el compte", "Icona nova per a l'app d'Android (opcional, al Perfil)"];</script>
+<script type="text/plain" id="vd2app">const IMG = {"abd5":"img/abd5.webp","acp":"img/acp.webp","add_curt":"img/add_curt.webp","add_llarg":"img/add_llarg.webp","add_major":"img/add_major.webp","add_pol":"img/add_pol.webp","adductors":"img/adductors.webp","alp":"img/alp.webp","anconi":"img/anconi.webp","biceps":"img/biceps.webp","biceps_fem":"img/biceps_fem.webp","braquial":"img/braquial.webp","braquiorad":"img/braquiorad.webp","delt_ant":"img/delt_ant.webp","delt_mig":"img/delt_mig.webp","delt_post":"img/delt_post.webp","deltoides":"img/deltoides.webp","dorsal":"img/dorsal.webp","ecc":"img/ecc.webp","ecd":"img/ecd.webp","ecd_peu":"img/ecd_peu.webp","ecom":"img/ecom.webp","ecp":"img/ecp.webp","edm":"img/edm.webp","eld":"img/eld.webp","elev_esc":"img/elev_esc.webp","elh":"img/elh.webp","elp":"img/elp.webp","ercc":"img/ercc.webp","erector":"img/erector.webp","erlc":"img/erlc.webp","ext_index":"img/ext_index.webp","fc5":"img/fc5.webp","fcc":"img/fcc.webp","fch":"img/fch.webp","fcp":"img/fcp.webp","fld":"img/fld.webp","flh":"img/flh.webp","flp":"img/flp.webp","fpd":"img/fpd.webp","frc":"img/frc.webp","fsd":"img/fsd.webp","gastro":"img/gastro.webp","gl_maj":"img/gl_maj.webp","gl_men":"img/gl_men.webp","gl_mig":"img/gl_mig.webp","gracil":"img/gracil.webp","infra":"img/infra.webp","llarg_cap":"img/llarg_cap.webp","llarg_coll":"img/llarg_coll.webp","multifids":"img/multifids.webp","oblic_ext":"img/oblic_ext.webp","oblic_int":"img/oblic_int.webp","opon5":"img/opon5.webp","opon_pol":"img/opon_pol.webp","palmar_ll":"img/palmar_ll.webp","pect_maj":"img/pect_maj.webp","pect_men":"img/pect_men.webp","pectini":"img/pectini.webp","per_ant":"img/per_ant.webp","per_curt":"img/per_curt.webp","per_llarg":"img/per_llarg.webp","piriforme":"img/piriforme.webp","pron_quad":"img/pron_quad.webp","pron_rodo":"img/pron_rodo.webp","psoes":"img/psoes.webp","quad_lumb":"img/quad_lumb.webp","quadriceps":"img/quadriceps.webp","recte_abd":"img/recte_abd.webp","recte_ant":"img/recte_ant.webp","rodo_maj":"img/rodo_maj.webp","rodo_men":"img/rodo_men.webp","romb":"img/romb.webp","sartori":"img/sartori.webp","semiesp_cap":"img/semiesp_cap.webp","semimemb":"img/semimemb.webp","semitend":"img/semitend.webp","serrat":"img/serrat.webp","soli":"img/soli.webp","subesc":"img/subesc.webp","suboccip":"img/suboccip.webp","supinador":"img/supinador.webp","supra":"img/supra.webp","tfl":"img/tfl.webp","tib_ant":"img/tib_ant.webp","tib_post":"img/tib_post.webp","transvers":"img/transvers.webp","trap_inf":"img/trap_inf.webp","trap_mig":"img/trap_mig.webp","trap_sup":"img/trap_sup.webp","triceps":"img/triceps.webp","vastos":"img/vastos.webp"};
 // MÚSCULS: anatomia (contrastada amb Moore, Netter, Kendall i Daniels) + proves dels apunts FUB
 // reg: esp, col, ma, mal, gen, tur, cer, lum
 // bm: {a:[PP,PF,Preses,Mov,MS?] valors 3-4-5, b:[PP,PF,Preses,Mov] valors 2-1-0}; ext:[PP,PF,Preses,Mov]
@@ -1246,6 +1345,378 @@ const REGIONS = {
  mal:{nom:"Maluc",bloc:3}, gen:{nom:"Genoll",bloc:3}, tur:{nom:"Turmell i peu",bloc:3},
  cer:{nom:"Raquis cervical",bloc:4}, dor:{nom:"Raquis dorsal",bloc:4}, lum:{nom:"Raquis lumbar",bloc:4}
 };
+
+// ESQUEMES · Músculs: «Recordatori anatòmic musculatura» (apunts de classe, Valoració i Diagnòstic II, FUB)
+// contrastat amb les fitxes de l'app (Moore, Netter, Kendall, Daniels) i els apunts de teoria dels blocs 2-4.
+// Camps: id · nom · img (imatge 3D) · fx (fitxa/es de MUSCLES amb proves) · o/i/a (línies; «Etiqueta: text» surt destacat)
+//        n (innervació, si no la dona la fitxa) · ull (diferència o errata del resum) · bib (què hi afegeix la bibliografia) · cli (clínica i apunts de teoria)
+const ESQ_REG = [
+ {r: 'esp', nom: 'Espatlla', sub: 'Cintura escapular i glenohumeral', ext: ['trap_mig']},
+ {r: 'col', nom: 'Colze', sub: 'Flexors i extensors', ext: ['anconi', 'pron_quad', 'supinador']},
+ {r: 'ma', nom: 'Canell i mà', sub: 'Avantbraç, tenar i hipotenar', ext: ['palmar_ll', 'fcp', 'edm', 'ext_index', 'opon5']},
+ {r: 'mal', nom: 'Maluc', sub: 'Glutis, flexors i adductors', ext: []},
+ {r: 'gen', nom: 'Genoll', sub: 'Quàdriceps i isquiosurals', ext: []},
+ {r: 'tur', nom: 'Turmell i peu', sub: 'Compartiments de la cama i peu', ext: []},
+ {r: 'raq', nom: 'Raquis', sub: 'Coll i lumbar', ext: ['llarg_coll', 'llarg_cap', 'suboccip', 'semiesp_cap', 'erector', 'multifids', 'recte_abd', 'oblic_ext', 'oblic_int', 'transvers']}
+];
+const ESQ_MUS = [
+// ───────────── ESPATLLA ─────────────
+{id: 'trap_sup', r: 'esp', nom: 'Trapezi superior', fx: 'trap_sup',
+ o: ["Protuberància occipital externa, 1/3 medial de la línia nucal superior, lligament nucal i apòfisi espinosa de C7"],
+ i: ["1/3 lateral de la clavícula i acromi"],
+ a: ["ESCÀPULA: bàscula lateral (rotació superior)", "CAP: extensió, inclinació homolateral i rotació contralateral"],
+ bib: "També eleva l'escàpula (encongir les espatlles): és el moviment que es valora al balanç muscular, conjuntament amb l'elevador.",
+ cli: "És estabilitzador escapular (rotador superior) amb el trapezi inferior i el serrat anterior."},
+{id: 'elev_esc', r: 'esp', nom: "Elevador de l'escàpula", fx: 'elev_esc',
+ o: ["Tubercles posteriors de les apòfisis transverses de C1-C4"],
+ i: ["Angle superomedial de l'escàpula"],
+ a: ["ESCÀPULA: bàscula medial (rotació inferior)", "CAP: extensió, rotació i inclinació homolateral"],
+ bib: "També eleva l'escàpula (d'aquí el nom). La inserció s'estén per la vora medial fins a l'arrel de l'espina."},
+{id: 'serrat', r: 'esp', nom: 'Serrat anterior', fx: 'serrat',
+ o: ["Cantell superior de la 1a i 2a costella i cantell lateral de les 10 primeres costelles"],
+ i: ["Cantell medial de la cara anterior de l'escàpula"],
+ a: ["ESCÀPULA: bàscula lateral (rotació superior)", "Fibres sup: elevació de l'escàpula", "Fibres inf: descens de l'escàpula i protracció", "RESPIRATÒRIA: inspiració forçada (amb punt fix a l'escàpula)", "POSTURAL: posició de l'escàpula respecte al tòrax (combinat amb els romboides)"],
+ ull: "Moore i Netter parlen de les 8-9 primeres costelles; el resum de classe en diu 10.",
+ cli: "És l'únic escapulotoràcic que participa en tots els components 3D de l'escàpula en elevar el braç. Lesió del n. toràcic llarg → escàpula alada."},
+{id: 'trap_inf', r: 'esp', nom: 'Trapezi inferior', fx: 'trap_inf',
+ o: ["Apòfisis espinoses de D6-D11"],
+ i: ["Tubercle del trapezi (a l'arrel de l'espina de l'escàpula)"],
+ a: ["ESCÀPULA: bàscula lateral (rotació superior) i descens (translació inferior)", "RAQUIS: translació homolateral i rotació contralateral"],
+ ull: "La bibliografia dona un origen més ampli: espinoses de T4 a T12 (D = dorsal = T).",
+ bib: "També fa retracció de l'escàpula i en controla l'elevació."},
+{id: 'romb', r: 'esp', nom: 'Romboides (major i menor)', fx: 'romb',
+ o: ["Menor: apòfisis espinoses de C7-D1 i lligament nucal", "Major: apòfisis espinoses de D1-D4"],
+ i: ["Menor: extrem medial de l'espina de l'escàpula", "Major: cantell medial de l'escàpula, entre l'espina i l'angle inferior"],
+ a: ["ESCÀPULA: elevació, bàscula medial (rotació inferior) i retracció (translació medial)", "RAQUIS: translació homolateral i rotació contralateral"],
+ ull: "Moore i Netter situen l'origen del romboide major a T2-T5 (el menor, a C7-T1)."},
+{id: 'infra', r: 'esp', nom: 'Infraespinós', fx: 'infra',
+ o: ["3/4 medials de la fossa infraespinosa"],
+ i: ["Tubercle major de l'húmer, cara mitjana, i càpsula articular"],
+ a: ["Estabilitzador G/H (++)", "Descens del cap humeral (+)"],
+ ull: "El resum diu «cara medial»: és la faceta mitjana (posterior) del tubercle major, que és a la part lateral de l'húmer.",
+ bib: "La seva acció principal és la RE de la G/H (amb el rodó menor). Forma part del manegot dels rotadors (SITS)."},
+{id: 'rodo_men', r: 'esp', nom: 'Rodó menor', fx: 'rodo_men',
+ o: ["Cantell superolateral de la fossa infraespinosa"],
+ i: ["Tubercle major de l'húmer, cara inferior, i càpsula articular"],
+ a: ["Estabilitzador G/H (+)", "Descens del cap humeral (++)", "ADD G/H"],
+ bib: "També fa RE de la G/H. A diferència de l'infraespinós (n. supraescapular), l'innerva el n. axil·lar."},
+{id: 'dorsal', r: 'esp', nom: 'Dorsal ample', fx: 'dorsal',
+ o: ["Apòfisis espinoses de D6-S5, 4 últimes costelles, fàscia toracolumbar, 1/3 posterior del llavi lateral de la cresta ilíaca i angle inferior de l'escàpula (inconstant)"],
+ i: ["Solc intertubercular de l'húmer"],
+ a: ["G/H: RI, ADD, extensió i descens del cap humeral", "RAQUIS: inclinació lateral, anteversió pèlvica i rotació homolateral", "Bilateral: extensió"],
+ bib: "Moore: espinoses de T7-T12 i, a través de la fàscia toracolumbar, les lumbars i el sacre. S'insereix al fons del solc intertubercular."},
+{id: 'rodo_maj', r: 'esp', nom: 'Rodó major', fx: 'rodo_maj',
+ o: ["Angle inferior de l'escàpula i 1/3 inferior del cantell lateral de l'escàpula"],
+ i: ["Cresta subtroquiniana (cresta del tubercle menor)"],
+ a: ["ADD, extensió i descens del cap humeral"],
+ bib: "També fa RI de la G/H: és sinergista del dorsal ample."},
+{id: 'subesc', r: 'esp', nom: 'Subescapular', fx: 'subesc',
+ o: ["Cara anterior de l'escàpula (fossa subescapular)"],
+ i: ["Tubercle menor de l'húmer"],
+ a: ["ADD i descens del cap humeral"],
+ bib: "La seva acció principal és la RI de la G/H; és l'estabilitzador anterior del cap humeral (manegot dels rotadors)."},
+{id: 'pect_maj', r: 'esp', nom: 'Pectoral major', fx: 'pect_maj',
+ o: ["Superfície anterior de la meitat esternal de la clavícula, superfície anterior de l'estèrnum, cartílags costals de les 7 primeres costelles i aponeurosi de l'oblic extern"],
+ i: ["Cresta del tubercle major de l'húmer"],
+ a: ["G/H: ADD", "Fibres sup: flexió i ADD horitzontal", "Fibres inf: descens del cap humeral", "TÒRAX: elevació (inspiració forçada)"],
+ bib: "També fa RI de la G/H. Moore parla dels cartílags costals 1r-6è."},
+{id: 'pect_men', r: 'esp', nom: 'Pectoral menor', fx: 'pect_men',
+ o: ["Superfície lateral de la 3a, 4a i 5a costelles"],
+ i: ["Cantell medial de l'apòfisi coracoide"],
+ a: ["ESCÀPULA: inclinació anterior", "TÒRAX: inspiració forçada"],
+ bib: "També fa descens i protracció de l'escàpula. Si és curt, porta la coracoide endavant (espatlles avançades)."},
+{id: 'supra', r: 'esp', nom: 'Supraespinós', fx: 'supra',
+ o: ["2/3 medials de la fossa supraespinosa de l'escàpula"],
+ i: ["Cara superior del tubercle major de l'húmer i càpsula articular"],
+ a: ["Estabilitzador G/H"],
+ bib: "Inicia l'ABD de la G/H (primers graus) i coapta el cap humeral."},
+{id: 'deltoides', r: 'esp', nom: 'Deltoides', img: 'deltoides', fx: ['delt_ant', 'delt_mig', 'delt_post'],
+ o: ["Cantell anterior i cara superior del 1/3 lateral de la clavícula, cantell lateral i superior de l'acromi i llavi inferior del cantell posterior de l'espina de l'escàpula"],
+ i: ["Tuberositat deltoïdal de l'húmer («V» deltoïdal)"],
+ a: ["Estabilitzador G/H (+)", "Fibres ant: flexió + ADD horitzontal (no ABD)", "Fibres post: extensió i ABD horitzontal"],
+ bib: "Fibres mitjanes (acromials): ABD de la G/H; en són el motor principal de 15º a 90º, un cop el supraespinós l'ha iniciada. Les anteriors també fan RI, i les posteriors, RE."},
+// ───────────── COLZE ─────────────
+{id: 'biceps', r: 'col', nom: 'Bíceps braquial', fx: 'biceps',
+ o: ["Cap curt: vèrtex de l'apòfisi coracoide (lateral)", "Cap llarg: tubercle supraglenoïdal de l'escàpula"],
+ i: ["Tuberositat bicipital del radi i expansió a la fàscia antebraquial (lacertus fibrosus)"],
+ a: ["Flexió G/H", "Flexió de colze", "Supinació de l'avantbraç", "La porció llarga ajuda a l'ABD si l'húmer és en RE"],
+ bib: "La supinació és més potent amb el colze flexionat a 90º.", cli: "Reflex bicipital = arrel C5."},
+{id: 'braquial', r: 'col', nom: 'Braquial anterior', fx: 'braquial',
+ o: ["Meitat distal de la cara anterior de l'húmer"],
+ i: ["Tuberositat del cúbit i cara anterior de l'apòfisi coronoide"],
+ a: ["Flexió de colze", "Reforç anterior de la càpsula del colze"],
+ bib: "És el flexor «pur» del colze: actua igual amb l'avantbraç en pronació o en supinació."},
+{id: 'braquiorad', r: 'col', nom: 'Braquioradial', fx: 'braquiorad',
+ o: ["1/3 inferior de la cara lateral de l'húmer, entre el braquial i l'ERLC"],
+ i: ["Cara lateral de la base de l'apòfisi estiloide del radi"],
+ a: ["Flexor de colze", "Pronosupinador: porta l'avantbraç a posició neutra", "S'oposa a les luxacions de colze"],
+ ull: "Al resum, «s'oposa a les luxacions de colze» surt a la columna de l'origen, però és una acció. La bibliografia situa l'origen als 2/3 proximals de la cresta supracondília lateral.",
+ cli: "Reflex estiloradial = arrel C6. Flexiona sobretot en posició neutra (polze amunt)."},
+{id: 'triceps', r: 'col', nom: 'Tríceps braquial', fx: 'triceps',
+ o: ["P. llarga: tubercle infraglenoïdal (regió axil·lar)", "Cap lateral: cara posterior de la diàfisi humeral, per sobre del solc del n. radial", "Cap medial: cara posterior de la diàfisi humeral, per sota del solc del n. radial"],
+ i: ["Superfície superoposterior de l'olècranon"],
+ a: ["Extensió de colze", "La porció llarga fa ADD i ajuda a l'extensió de la G/H"],
+ ull: "El resum no anomena els caps: l'ordre és porció llarga, cap lateral i cap medial.", cli: "Reflex tricipital = arrel C7."},
+// ───────────── CANELL I MÀ ─────────────
+{id: 'flp', r: 'ma', nom: 'Flexor llarg del polze', fx: 'flp',
+ o: ["Regió anteromedial del radi i membrana interòssia"],
+ i: ["Cara anterior de la base de la falange distal del polze"],
+ a: ["Flexió de la MTCF i la IF del polze", "Participa en l'oposició del polze"],
+ cli: "És l'únic múscul que flexiona la IF del polze: el pacient l'utilitza per compensar el signe de Froment (lesió del n. cubital)."},
+{id: 'fpd', r: 'ma', nom: 'Flexor profund dels dits', fx: 'fpd',
+ o: ["3/4 superiors de la cara anterior del cúbit i membrana interòssia"],
+ i: ["4 tendons que perforen els del FSD i s'insereixen a la cara anterior de la base de F3"],
+ a: ["Flexió de la IFD del 2n al 5è dit", "Ajuda a la flexió de la IFP i la MTCF", "Ajuda a l'ADD del 2n i 4t dits", "Ajuda a la flexió de canell"],
+ bib: "És l'únic flexor de la IFD. Té doble innervació: n. interossi anterior (medià) per als dits 2-3 i n. cubital per als dits 4-5.", cli: "Miotoma C8."},
+{id: 'fsd', r: 'ma', nom: 'Flexor superficial dels dits', fx: 'fsd',
+ o: ["Epicòndil medial, LCR, cara anterior de l'apòfisi coronoide, arcada radiocubital i línia obliqua del radi"],
+ i: ["4 tendons que s'insereixen als cantells lateral i medial de F2 del 2n al 5è dit"],
+ a: ["Flexió de la IFP del 2n al 5è dit", "Flexió de la MCF i del canell"],
+ ull: "El resum diu «LCR», però l'origen del FSD és al costat medial: segons Moore és el lligament col·lateral cubital (amb l'epicòndil medial i la coronoide).",
+ bib: "No actua sobre la IFD: per això el test del FSD es fa bloquejant els altres dits en extensió."},
+{id: 'pron_rodo', r: 'ma', nom: 'Pronador rodó', fx: 'pron_rodo',
+ o: ["Cara anterior de l'epicòndil medial i regió superomedial de la cara anterior de l'apòfisi coronoide del cúbit"],
+ i: ["Terç mitjà de la cara lateral del radi"],
+ a: ["Pronació de l'avantbraç", "Flexió de colze («colze de finesa»)", "Estabilitzador de colze"],
+ cli: "Té dos caps (humeral i cubital) i el n. medià hi passa pel mig: és un lloc de compressió del medià."},
+{id: 'frc', r: 'ma', nom: 'Flexor radial del carp', fx: 'frc',
+ o: ["Cara anterior de l'epicòndil medial i fàscia antebraquial"],
+ i: ["Cara anterior de la base del 2n MTC, amb expansions al 3r MTC"],
+ a: ["Flexió i ABD (desviació radial) de canell", "Pronador i flexor de colze"]},
+{id: 'fcc', r: 'ma', nom: 'Flexor cubital del carp', fx: 'fcc',
+ o: ["Epicòndil medial, cantell medial de l'olècranon i 2/3 proximals del cantell posterior del cúbit"],
+ i: ["Pisiforme, amb expansions al ganxut, al 4t i 5è MTC, al RMF i a l'ABD del 5è dit"],
+ a: ["Flexió i desviació cubital de canell", "Flexió de colze", "Tensió transversal del RMF"],
+ cli: "L'arcada del FCC (lligament d'Osborne) és un lloc de compressió del n. cubital."},
+{id: 'erlc', r: 'ma', nom: 'Extensor radial llarg del carp', fx: 'erlc',
+ o: ["1/3 inferior de la cresta supracondília lateral de l'húmer"],
+ i: ["Cantell radial de la cara dorsal del 2n MTC"],
+ a: ["Extensió i desviació radial de canell", "Flexió de colze", "Estabilitzador"],
+ cli: "Miotoma C6 (extensors radials del carp)."},
+{id: 'ercc', r: 'ma', nom: 'Extensor radial curt del carp', fx: 'ercc',
+ o: ["Epicòndil lateral, LCR del colze i fàscia antebraquial profunda"],
+ i: ["Superfície dorsal de la base del 3r MTC"],
+ a: ["Extensió de canell"],
+ bib: "També fa desviació radial i estabilitza el canell durant la prensió.", cli: "És l'estructura clàssica de l'epicondilàlgia (epicondilitis)."},
+{id: 'alp', r: 'ma', nom: 'Abductor llarg del polze', fx: 'alp',
+ o: ["Terç mitjà de les cares posteriors del cúbit i del radi"],
+ i: ["Cantell radial de la base del 1r MTC"],
+ a: ["Lleugera desviació radial de canell", "Extensor de la C-MTC", "ABD del polze", "Estabilitzador de la trapeziometacarpiana"],
+ cli: "Amb l'extensor curt del polze forma el límit radial de la tabaquera anatòmica (tenosinovitis de De Quervain)."},
+{id: 'ecp', r: 'ma', nom: 'Extensor curt del polze', fx: 'ecp',
+ o: ["Terç mitjà de la cara posterior del radi i membrana interòssia (inserció al cúbit inconstant)"],
+ i: ["Superfície dorsal de la base de la falange proximal del polze"],
+ a: ["Extensió de la C-MTC", "Extensió de la MTCF 1", "Estabilització de la MTCF 1"],
+ bib: "No estén la IF del polze (això és feina de l'extensor llarg)."},
+{id: 'elp', r: 'ma', nom: 'Extensor llarg del polze', fx: 'elp',
+ o: ["Terç mitjà de la cara posterior del cúbit, distal a l'abductor llarg del polze, i membrana interòssia"],
+ i: ["Cara dorsal de la base de la falange distal del polze"],
+ a: ["Extensió de la IF del polze", "Extensió de la MTCF 1 i de la C-MTC 1", "ABD i extensió de canell"],
+ ull: "Possible errata al resum: diu «base de la falange proximal» i «extensió IFP», però el polze només té una IF. L'extensor llarg s'insereix a la falange DISTAL i és l'únic que estén la IF del polze (Moore, Netter i Kendall).",
+ cli: "Límit cubital de la tabaquera anatòmica."},
+{id: 'ecd', r: 'ma', nom: 'Extensor comú dels dits', fx: 'ecd',
+ o: ["Epicòndil lateral i fàscia antebraquial profunda"],
+ i: ["4 tendons (2n a 5è dit) que, a nivell de la IFP, es divideixen en 3 feixos: el del mig a la base de la cara dorsal de F2 i els dos laterals a la base de F3"],
+ a: ["Extensió de la MCF i les IF del 2n al 5è dit", "ABD del 2n, 4t i 5è dit", "Extensió de canell"]},
+{id: 'ecc', r: 'ma', nom: 'Extensor cubital del carp', fx: 'ecc',
+ o: ["Epicòndil lateral, 3/4 superiors de la cresta del cantell posterior del cúbit i fàscia antebraquial profunda"],
+ i: ["Cara dorsal de la base del 5è MTC"],
+ a: ["Extensió i desviació cubital de canell", "Estabilitzador de colze", "Estabilitzador medial de la mà"],
+ ull: "El resum diu «cantell radial» de la base del 5è MTC; la bibliografia el situa al tubercle del costat cubital (medial), coherent amb la desviació cubital que fa."},
+{id: 'acp', r: 'ma', nom: 'Abductor curt del polze', fx: 'acp',
+ o: ["Retinacle dels flexors i tubercles del trapezi i de l'escafoide"],
+ i: ["Cantell radial de la base de F1 del polze"],
+ a: ["ABD de la C-MTC i de la MTCF del polze", "Extensió de la IF del polze i oposició"],
+ cli: "S'atrofia a la síndrome del túnel carpià (eminència tenar, n. medià)."},
+{id: 'opon_pol', r: 'ma', nom: 'Oponent del polze', fx: 'opon_pol',
+ o: ["Tubercle del trapezi i retinacle dels flexors"],
+ i: ["Cantell radial del 1r MTC"],
+ a: ["Oposició del polze (flexió + ABD + RI de la C-MTC)", "Flexió de la MTCF del polze"]},
+{id: 'add_pol', r: 'ma', nom: 'Adductor del polze', fx: 'add_pol',
+ o: ["Porció transversa: cara anterior del 3r MTC", "Porció obliqua: bases del 2n i 3r MTC i ossos trapezoide i gran (capitat)"],
+ i: ["Cara medial de la base de la falange proximal del polze i os sesamoide"],
+ a: ["ADD del polze"],
+ cli: "Signe de Froment (lesió del n. cubital): el pacient flexiona la IF del polze (FLP) per compensar-ne la debilitat."},
+{id: 'abd5', r: 'ma', nom: 'Abductor del 5è dit', img: 'abd5',
+ o: ["Pisiforme i tendó del FCC"],
+ i: ["Cantell cubital de la base de la falange proximal del 5è dit"],
+ a: ["ABD de la MTCF del 5è dit", "Flexió de la MTCF i extensió de la IF del 5è dit"],
+ n: "Nervi cubital, branca profunda (C8-T1)",
+ bib: "És el múscul més superficial i medial de l'eminència hipotenar."},
+{id: 'fc5', r: 'ma', nom: 'Flexor curt del 5è dit', fx: 'fc5',
+ o: ["RMF i apòfisi unciforme (ganxo) del ganxut"],
+ i: ["Cantell cubital de la base de la falange proximal del 5è dit"],
+ a: ["Flexió de la MTCF del 5è dit i oposició del 5è dit"]},
+// ───────────── MALUC ─────────────
+{id: 'gl_maj', r: 'mal', nom: 'Gluti major', fx: 'gl_maj',
+ o: ["Superficial: llavi extern de la cresta ilíaca i cara posterior de les crestes mitjana i intermèdia del sacre", "Profund: part posterosuperior del coxal, cara lateral del sacre i còccix i lligaments sacroilíac i sacrotuberós"],
+ i: ["Fibres profundes: tuberositat glútia del fèmur (línia aspra)", "Fibres superficials: tracte iliotibial"],
+ a: ["Extensor i RE de maluc", "Estabilitzador i «coixí contràctil»"],
+ bib: "Les fibres superiors ajuden a l'ABD i les inferiors, a l'ADD.", cli: "Miotoma S2. És l'extensor principal del maluc."},
+{id: 'gl_mig', r: 'mal', nom: 'Gluti mig', fx: 'gl_mig',
+ o: ["Superfície externa de l'ili, entre les línies glúties anterior i posterior, i aponeurosi glútia"],
+ i: ["Cara lateral del trocànter major"],
+ a: ["ABD i estabilitzador del maluc", "Fibres ant: flexió i RI", "Fibres post: extensió i RE"],
+ cli: "Si és dèbil: signe de Trendelenburg (cau la pelvis del costat contralateral en suport monopodal)."},
+{id: 'gl_men', r: 'mal', nom: 'Gluti menor', fx: 'gl_men',
+ o: ["Superfície externa de l'os coxal, per darrere de la línia glútia anterior"],
+ i: ["Cara anterior del trocànter major"],
+ a: ["Flexió i ABD de maluc", "Fibres ant: RI de maluc", "Estabilització"],
+ bib: "Moore situa l'origen entre les línies glúties anterior i inferior. Coapta el cap femoral."},
+{id: 'tfl', r: 'mal', nom: 'Tensor de la fàscia lata (TFL)', fx: 'tfl',
+ o: ["Porció anterior del llavi lateral de la cresta ilíaca, superfície lateral de l'EIAS i fàscia lata"],
+ i: ["Tracte iliotibial i tubercle de Gerdy"],
+ a: ["Flexió, ABD i RI de maluc", "RE de genoll i estabilitzador"],
+ cli: "Si domina sobre el gluti mig posterior → patró flexió/RI/ADD a l'squat monopodal."},
+{id: 'piriforme', r: 'mal', nom: 'Piramidal (piriforme)', fx: 'piriforme',
+ o: ["Marge lateral de la cara anterior de S2, S3 i S4"],
+ i: ["Marge superior del trocànter major"],
+ a: ["Estabilització i coaptació sacroilíaca", "RE i ABD de maluc"],
+ bib: "Amb el maluc flexionat més de 60-90º, passa a fer RI (inversió de l'acció).", cli: "Síndrome piramidal (gluti profund): pot comprimir el n. ciàtic (test FAIR)."},
+{id: 'sartori', r: 'mal', nom: 'Sartori', fx: 'sartori',
+ o: ["EIAS"],
+ i: ["1/4 superior de la cara medial i marge anterior de la tíbia (pota d'ànec)"],
+ a: ["MALUC: flexió, ABD i RE", "GENOLL: flexió i RI", "Reforç antivalg"],
+ cli: "Pota d'ànec = Sartori, Gràcil i semiTendinós («SGT»)."},
+{id: 'psoes', r: 'mal', nom: 'Psoes ilíac', fx: 'psoes',
+ o: ["Psoes major: apòfisis transverses de L1-L5 i cossos de T12-L4", "Ilíac: 2/3 superiors de la cara interna de la fossa ilíaca i base (ala) del sacre"],
+ i: ["Trocànter menor"],
+ a: ["Flexor de maluc", "Rotador contralateral del raquis", "Estabilitzador", "Fibres altes: deslordosants", "Fibres baixes: lordosants", "Rotació del maluc? (discutida)"],
+ bib: "Moore li atribueix una lleugera RE del maluc. Amb punt fix al fèmur, flexiona el tronc.", cli: "Miotoma L1-L2."},
+{id: 'pectini', r: 'mal', nom: 'Pectini', img: 'pectini', fx: 'adductors',
+ o: ["Branca superior del pubis (cresta pectínia)"],
+ i: ["Cara posterior de l'epífisi proximal del fèmur (línia pectínia)"],
+ a: ["ADD i flexió de maluc"],
+ n: "Nervi femoral (L2-L3); de vegades, també l'obturador"},
+{id: 'add_llarg', r: 'mal', nom: 'Adductor llarg', img: 'add_llarg', fx: 'adductors',
+ o: ["Cara anterior del pubis, a la unió entre la cresta i la símfisi"],
+ i: ["1/3 mitjà del llavi medial de la línia aspra"],
+ a: ["Adductor de maluc", "Coaptador de la símfisi púbica"],
+ n: "Nervi obturador (L2-L4)", bib: "També col·labora en la flexió del maluc."},
+{id: 'add_curt', r: 'mal', nom: 'Adductor curt', img: 'add_curt', fx: 'adductors',
+ o: ["Superfície lateral de la branca inferior del pubis"],
+ i: ["2/3 distals de la línia pectínia i 1/3 proximal de la línia aspra del fèmur"],
+ a: ["ADD de maluc"],
+ n: "Nervi obturador (L2-L4)"},
+{id: 'add_major', r: 'mal', nom: 'Adductor major', img: 'add_major', fx: 'adductors',
+ o: ["Cara externa de la branca isquiopúbica i cara posterior de la tuberositat isquiàtica"],
+ i: ["Part medial de la línia aspra, línia supracondília medial i tubercle de l'adductor"],
+ a: ["ADD de maluc"],
+ n: "Porció adductora: n. obturador (L2-L4) · porció isquiàtica: n. ciàtic, branca tibial (L4)",
+ bib: "La porció isquiàtica (la que va al tubercle de l'adductor) també fa extensió del maluc."},
+{id: 'gracil', r: 'mal', nom: 'Gràcil', img: 'gracil', fx: 'adductors',
+ o: ["Branca inferior del pubis"],
+ i: ["1/4 superior de la cara medial de la tíbia, posterior al sartori i superior al semitendinós"],
+ a: ["ADD i flexió de maluc", "RI de genoll", "Reforç antivalg"],
+ n: "Nervi obturador (L2-L3)", bib: "És l'únic adductor biarticular: també flexiona el genoll."},
+// ───────────── GENOLL ─────────────
+{id: 'quadriceps', r: 'gen', nom: 'Quàdriceps femoral', img: 'quadriceps', fx: ['recte_ant', 'vastos'],
+ o: ["RF: EIAI (directe), solc supraacetabular (reflex) i trocànter major (recurrent)", "VL: llavi lateral de la línia aspra", "VI: 2/3 superiors de la cara anterolateral del fèmur", "VM: llavi medial de la línia aspra"],
+ i: ["RF: base de la ròtula i TTA", "VL: base i cara lateral de la ròtula i tíbia", "VI: sector posterior de la base de la ròtula", "VM: base i cara medial de la ròtula i tíbia"],
+ a: ["RF: flexió i estabilització de maluc", "4 ventres: extensió de genoll"],
+ cli: "Miotoma L3; reflex rotulià L3-L4. El vast medial oblic estabilitza la ròtula medialment."},
+{id: 'biceps_fem', r: 'gen', nom: 'Bíceps femoral', fx: 'biceps_fem',
+ o: ["P. llarga: tuberositat isquiàtica, entre el ST i el SM", "P. curta: 2/3 inferiors de la línia aspra"],
+ i: ["Cara posterolateral del cap del peroné, còndil tibial lateral i fàscia"],
+ a: ["Extensió de maluc", "Flexió i RL de genoll", "Estabilitzador"],
+ bib: "L'extensió de maluc només la fa la porció llarga (la curta no creua el maluc)."},
+{id: 'semitend', r: 'gen', nom: 'Semitendinós', fx: 'semitend',
+ o: ["Tuberositat isquiàtica (tendó comú amb la p. llarga del bíceps femoral)"],
+ i: ["Pota d'ànec: darrere del sartori, per sota del gràcil i davant del LCT"],
+ a: ["Extensió i RM de maluc", "Flexió i RM de genoll", "Estabilitzador"],
+ cli: "Al test d'isquiosurals, el ST i el SM s'emfatitzen amb la tíbia en RI."},
+{id: 'semimemb', r: 'gen', nom: 'Semimembranós', fx: 'semimemb',
+ o: ["Tuberositat isquiàtica, anterolateral respecte al bíceps femoral"],
+ i: ["Directe: cara posteromedial del replà tibial", "Reflex: cara anteromedial de l'epífisi proximal de la tíbia", "Recurrent: còndil lateral (lligament popliti oblic)"],
+ a: ["Igual que el ST: extensió i RM de maluc, flexió i RM de genoll, estabilitzador"],
+ bib: "Té expansions al menisc medial, que retira cap enrere durant la flexió."},
+// ───────────── TURMELL I PEU ─────────────
+{id: 'gastro', r: 'tur', nom: 'Gastrocnemis (bessons)', fx: 'gastro',
+ o: ["Cap medial: part posterosuperior de l'epicòndil medial i còndil medial del fèmur", "Cap lateral: cara posterosuperior del còndil lateral"],
+ i: ["Tendó comú (d'Aquil·les) al marge posteroinferior del calcani"],
+ a: ["Varo del retropeu", "Drenatge venós", "CCO: flexió plantar de turmell; ajuden a la flexió de genoll", "CCT: ajuden a l'extensió de genoll"],
+ cli: "Miotoma S1; reflex aquil·lià S1. Són més eficaços amb el genoll en extensió."},
+{id: 'soli', r: 'tur', nom: 'Soli', fx: 'soli',
+ o: ["Cara posterior del cap del peroné i 1/3 proximal del cos; cresta obliqua de la tíbia i 1/3 del marge medial de la tíbia"],
+ i: ["Tendó comú a la cara posteroinferior del calcani"],
+ a: ["Varo del retropeu", "Drenatge venós", "CCO: flexió plantar de turmell", "CCT: ajuda a l'extensió de genoll"],
+ ull: "Al resum, la fila del soli repeteix que «els gastrocnemis ajuden a la flexió de genoll». El soli no creua el genoll, així que no el flexiona: treballa sobretot amb el genoll flexionat (i es valora així)."},
+{id: 'tib_post', r: 'tur', nom: 'Tibial posterior', fx: 'tib_post',
+ o: ["Membrana interòssia, marge lateral de la cara posterior de la tíbia i 2/3 proximals de la superfície medial del peroné"],
+ i: ["Tuberositat del navicular (escafoide)"],
+ a: ["Inversió del peu", "RE de genoll (en CCT i amb el genoll flexionat)"],
+ bib: "També flexió plantar; és el principal sostenidor de l'arc longitudinal medial. Té expansions a cuneïformes, cuboide i bases dels MTT.",
+ cli: "Reflex tibial posterior = L5. La seva disfunció s'associa al peu pla adquirit (signe «too many toes»)."},
+{id: 'fld', r: 'tur', nom: 'Flexor llarg dels dits', fx: 'fld',
+ o: ["1/3 mitjà de la cara posterior de la tíbia, sota la cresta obliqua"],
+ i: ["Cara plantar de la base de la falange distal dels 4 últims dits"],
+ a: ["Flexió de les IF i MTTF dels 4 últims dits", "Flexió plantar de turmell i inversió del peu"]},
+{id: 'flh', r: 'tur', nom: "Flexor llarg de l'hàl·lux", fx: 'flh',
+ o: ["2/3 distals de la cara posterior del peroné"],
+ i: ["Cara plantar de la base de la falange distal de l'hàl·lux"],
+ a: ["Flexor de l'hàl·lux i del turmell, i inversor del peu", "Estabilitzador de la pinça tibioperoneal"],
+ bib: "Sosté l'ALM i dona l'impuls final de la marxa."},
+{id: 'fch', r: 'tur', nom: "Flexor curt de l'hàl·lux", fx: 'fch',
+ o: ["Marge medial de la cara plantar del cuboide", "Marge anterior de la cara plantar de la 2a i 3a cunyes"],
+ i: ["Marges medial i lateral de la base de la falange proximal de l'hàl·lux"],
+ a: ["Flexió de la MTTF del 1r dit"],
+ bib: "Els seus dos tendons porten els ossos sesamoides de l'hàl·lux."},
+{id: 'tib_ant', r: 'tur', nom: 'Tibial anterior', fx: 'tib_ant',
+ o: ["2/3 superiors de la cara lateral de la tíbia"],
+ i: ["Marge anteroinferior de la cara medial del cuneïforme medial, amb expansió a la base del 1r MTT"],
+ a: ["Flexió dorsal de turmell", "Supinació i ADD del peu"],
+ cli: "Miotoma L4. Si és dèbil: marxa en steppage (peu caigut)."},
+{id: 'per_ant', r: 'tur', nom: 'Peroneu anterior (3r peroneu)', fx: 'per_ant',
+ o: ["1/4 inferior de la cara medial del peroné"],
+ i: ["Cara dorsal de la base del 4t i 5è MTT"],
+ a: ["Eversió de turmell (flexió dorsal, ABD i pronació)"],
+ bib: "Segons Moore s'insereix sobretot a la base del 5è MTT. És un múscul inconstant."},
+{id: 'eld', r: 'tur', nom: 'Extensor llarg dels dits', fx: 'eld',
+ o: ["3/4 superiors de la cara medial del peroné, punt anterolateral de la cara superior de la tíbia i membrana interòssia"],
+ i: ["Cara dorsal de la base de la falange mitjana i la distal dels 4 últims dits"],
+ a: ["Extensió de les IF i MTTF dels 4 últims dits", "Flexió dorsal de turmell", "Eversió del peu"],
+ cli: "Miotoma L5 als apunts: «extensor llarg dels dits del peu»."},
+{id: 'ecd_peu', r: 'tur', nom: 'Extensor curt dels dits (pedi)', fx: 'ecd_peu',
+ o: ["Marge anterolateral de la cara superior del calcani"],
+ i: ["Hàl·lux: cara dorsal de la base de la falange proximal", "Dits II-IV: 3 tendons al marge lateral dels tendons de l'ELD"],
+ a: ["Extensor dels 4 primers dits"]},
+{id: 'elh', r: 'tur', nom: "Extensor llarg de l'hàl·lux", fx: 'elh',
+ o: ["1/4 de la meitat superior de la cara medial del peroné i membrana interòssia"],
+ i: ["Cara dorsal de la base de la falange distal de l'hàl·lux, amb expansions a la falange proximal"],
+ a: ["Extensió de l'hàl·lux", "Estabilitzador", "Indirectament: ADD i supinació del peu i flexió dorsal de turmell"],
+ cli: "Múscul clau per valorar l'arrel L5."},
+{id: 'per_llarg', r: 'tur', nom: 'Peroneu llarg', fx: 'per_llarg',
+ o: ["Còndil lateral de la tíbia, cap i 2/3 proximals de la cara lateral del peroné i envà intermuscular"],
+ i: ["Cara plantar de la base del 1r MTT i cuneïforme medial"],
+ a: ["Pronador i ABD del peu", "Estabilitzador lateral"],
+ bib: "També fa flexió plantar i abaixa el cap del 1r MTT. Creua la planta pel solc del cuboide i sosté l'arc transvers."},
+{id: 'per_curt', r: 'tur', nom: 'Peroneu curt', fx: 'per_curt',
+ o: ["1/2 inferior de la cara lateral del peroné i envà intermuscular"],
+ i: ["Marge lateral de la tuberositat del 5è MTT"],
+ a: ["Pronador i ABD del peu", "Estabilitzador lateral"],
+ cli: "En els esquinços d'inversió pot arrencar l'estiloide del 5è MTT (fractura per avulsió; regles d'Ottawa)."},
+// ───────────── RAQUIS ─────────────
+{id: 'ecom', r: 'raq', nom: 'Esternocleidomastoidal (ECOM)', fx: 'ecom',
+ o: ["Apòfisi mastoide de l'os temporal"],
+ i: ["Manubri de l'estèrnum i part superior del 1/3 mitjà de la clavícula"],
+ a: ["Flexió, rotació contralateral i inclinació homolateral del cap", "Actua en la inspiració forçada"],
+ ull: "El resum pren la mastoide com a origen. Moore ho descriu a l'inrevés: origen al manubri i al terç medial de la clavícula, i inserció a la mastoide.",
+ cli: "Miotoma C2. És un flexor superficial que compensa quan fallen els flexors profunds."},
+{id: 'quad_lumb', r: 'raq', nom: 'Quadrat lumbar', fx: 'quad_lumb',
+ o: ["Llavi intern de la cresta ilíaca i lligament iliolumbar"],
+ i: ["12a costella i apòfisis costiformes de L1 a L4"],
+ a: ["Depressió de les costelles (espiració)", "Flexió lateral de la columna vertebral"],
+ bib: "També eleva l'hemipelvis; si actuen tots dos (bilateral), fan extensió lumbar."}
+];
+// Abreviatures dels apunts (es poden tocar per veure què volen dir)
+const ESQ_ABBR = {'G/H': 'Articulació glenohumeral', 'GH': 'Articulació glenohumeral', 'RI': 'Rotació interna', 'RE': 'Rotació externa', 'RL': 'Rotació lateral (= RE)', 'RM': 'Rotació medial (= RI)',
+ 'ABD': 'Abducció', 'ADD': 'Adducció', 'MTC': 'Metacarpià', 'MCF': 'Articulació metacarpofalàngica', 'MTCF': 'Articulació metacarpofalàngica', 'IF': 'Articulació interfalàngica',
+ 'IFP': 'Interfalàngica proximal', 'IFD': 'Interfalàngica distal', 'C-MTC': 'Articulació carpometacarpiana', 'MTT': 'Metatarsià', 'MTTF': 'Articulació metatarsofalàngica',
+ 'F1': 'Falange proximal', 'F2': 'Falange mitjana', 'F3': 'Falange distal', 'FSD': 'Flexor superficial dels dits', 'FCC': 'Flexor cubital del carp', 'FLP': 'Flexor llarg del polze',
+ 'ERLC': 'Extensor radial llarg del carp', 'ELD': 'Extensor llarg dels dits', 'LCR': 'Lligament col·lateral radial', 'RMF': 'Retinacle dels músculs flexors',
+ 'TTA': 'Tuberositat anterior de la tíbia', 'EIAS': 'Espina ilíaca anterosuperior', 'EIAI': 'Espina ilíaca anteroinferior', 'LCT': 'Lligament col·lateral tibial (medial)',
+ 'ST': 'Semitendinós', 'SM': 'Semimembranós', 'RF': 'Recte femoral', 'VL': 'Vast lateral', 'VI': 'Vast intermedi', 'VM': 'Vast medial',
+ 'CCO': 'Cadena cinètica oberta', 'CCT': 'Cadena cinètica tancada', 'ALM': 'Arc longitudinal medial', 'SITS': 'Supraespinós, Infraespinós, Teres minor (rodó menor) i Subescapular', 'TFL': 'Tensor de la fàscia lata'};
 
 // PATRONS CLÍNICS I PROVES ESPECIALS (valors S/E/LR transcrits dels apunts FUB)
 // t: [nom, alias[], S, E, LR+, LR-, PP, PF, Moviment, Positiu]
@@ -2106,7 +2577,8 @@ function imgTag(id, {hide = false, zoom = true, cls = ''} = {}) {
 }
 const figM = (id, o = {}) => IMGS[id] ? `<figure class="mfig${o.small ? ' small' : ''}">${imgTag(id, o)}${o.zoom === false ? '' : '<span class="zhint" aria-hidden="true">⤢</span>'}</figure>` : '';
 function openZoom(id, hide) {
-  const m = mById(id); if (!m) return;
+  const e = typeof ESQ_MUS === 'object' && ESQ_MUS.find(x => x.img === id);
+  const m = mById(id) || (e && IMGS[id] && {nom: e.nom, reg: (mById([].concat(e.fx || [])[0]) || {}).reg}); if (!m) return;
   const z = document.createElement('div'); z.className = 'zoom'; z.setAttribute('role', 'dialog'); z.setAttribute('aria-label', 'Imatge ampliada');
   z.innerHTML = `<figure><img src="${IMGS[id]}" alt="${esc(hide ? 'Múscul marcat en vermell' : m.nom)}"><figcaption>${hide ? 'Quin múscul és?' : `<b>${esc(m.nom)}</b><small>${esc(regName(m.reg))}</small>`}</figcaption></figure><button class="zclose" aria-label="Tanca">✕</button>`;
   const close = () => { z.remove(); document.removeEventListener('keydown', onk); window.removeEventListener('hashchange', close); };
@@ -2124,7 +2596,7 @@ const KEY = 'vd2-estudi-v1';
 const def = () => ({name: 'Marta', cards: {}, ans: 0, ok: 0, reg: {}, days: {}, errors: [], focus: [], best: {}, exams: [], lists: {},
   skin: 'turquesa', accent: '', mode: 'auto', anim: true, sound: true, goal: 40, buddy: true, cheer: true, cheerAt: 0, cheerDay: {d: '', n: 0}, exam: '2026-12-17', dayReg: {},
   lv: [], explain: 'all', autoNext: false, showImg: true, timer: true, combo: true, confetti: true, vib: true, vol: 2, nq: 0, fsize: 'm', corners: 'round', avatar: '',
-  hExam: true, hTip: true, hMeta: true, lvStat: {}, notif: true, nTrain: true, nWknd: true, nHour: 18, tourVer: 0, seen: {}, order: 'temari', sv: 4});
+  hExam: true, hTip: true, hMeta: true, lvStat: {}, notif: true, nTrain: true, nWknd: true, nHour: 18, tourVer: 0, seen: {}, order: 'temari', esq: {k: {}, r: 'esp', rev: false}, sv: 4});
 const PREFS = ['name', 'skin', 'accent', 'mode', 'anim', 'sound', 'goal', 'buddy', 'cheer', 'joy', 'exam', 'planStart',
   'lv', 'explain', 'autoNext', 'showImg', 'timer', 'combo', 'confetti', 'vib', 'vol', 'nq', 'fsize', 'corners', 'avatar', 'hExam', 'hTip', 'hMeta', 'notif', 'nTrain', 'nWknd', 'nHour', 'tourVer', 'order'];
 // Compatibilitat: qualsevol progrés guardat per una versió anterior (o importat amb un codi) passa per aquí.
@@ -2150,6 +2622,11 @@ function migrate(o) {
   if (![20, 40, 60, 80, 120].includes(+o.goal)) o.goal = 40; o.goal = +o.goal;
   if (typeof o.exam !== 'string' || (o.exam && !/^\d{4}-\d{2}-\d{2}$/.test(o.exam))) o.exam = '';
   o.exams = o.exams.filter(e => e && typeof e.d === 'string' && typeof e.g === 'number');
+  // v14: esquemes (músculs que ja te saps, regió i mode repàs)
+  if (!o.esq || typeof o.esq !== 'object' || Array.isArray(o.esq)) o.esq = {};
+  o.esq = Object.assign({k: {}, r: 'esp', rev: false}, o.esq);
+  if (!o.esq.k || typeof o.esq.k !== 'object' || Array.isArray(o.esq.k)) o.esq.k = {};
+  if (!ESQ_REG.some(g => g.r === o.esq.r)) o.esq.r = 'esp'; o.esq.rev = !!o.esq.rev;
   o.sv = 4; return o;
 }
 let S = def();
@@ -2890,7 +3367,7 @@ const VIEWS = {};
 // (p. ex. Test → «Altres modes» → Estudia → ‹ ja no torna al test, sinó a l'Inici).
 const NAV = {i: 0, views: [], replacing: false};
 let curView = 'inici';
-const parentOf = v => v === 'inici' ? null : MODES.some(m => m.id === v) ? 'estudia' : 'inici';
+const parentOf = v => v === 'inici' ? null : MODES.some(m => m.id === v) ? 'estudia' : v.startsWith('esq-') ? 'esquemes' : 'inici';
 function goBack() {
   if (TR) { endTour(); return true; }                                  // primer tanca el tour
   const z = $('.zoom'); if (z) { z.click(); return true; }           // primer tanca la imatge ampliada
@@ -2913,7 +3390,7 @@ function route() {
   }
   const same = v === curView && main.childElementCount > 0, back = i < NAV.i;   // mateixa pantalla (p. ex. tocar el mapa): sense animació d'entrada
   NAV.replacing = false; NAV.i = i; NAV.views[i] = v; curView = v;
-  $$('.nav a').forEach(a => { const on = a.dataset.v === v || (a.dataset.v === 'estudia' && MODES.some(m => m.id === v)); a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  $$('.nav a').forEach(a => { const on = a.dataset.v === v || (a.dataset.v === 'estudia' && MODES.some(m => m.id === v)) || (a.dataset.v === 'esquemes' && v.startsWith('esq-')); a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   $$('.who, .avatar.top').forEach(a => a.classList.toggle('on', v === 'perfil'));
   clearInterval(window.__tick);
   const y = same && NAV.keep ? scrollY : 0; NAV.keep = false;
@@ -2979,7 +3456,8 @@ const ICONS = {
   muscle: '<path d="M5 18c2-6 3-10 7-12 3 1 4 4 3 7 2 0 4 1 4 3-3 2-9 3-14 2z"/>',
   chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
-  play: '<circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l6-3.5z"/>'
+  play: '<circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l6-3.5z"/>',
+  scheme: '<rect x="3" y="3" width="7.5" height="6" rx="1.6"/><rect x="13.5" y="3" width="7.5" height="6" rx="1.6"/><rect x="8.25" y="15" width="7.5" height="6" rx="1.6"/><path d="M6.75 9v3h10.5V9M12 12v3"/>'
 };
 const icon = (k, c = '') => `<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[k]}</svg>`;
 
@@ -3690,7 +4168,7 @@ const TOUR = [
   {v: 'pla', s: '.plan', t: 'El pla dia a dia', d: "Cada dia té les seves tasques (targetes, test, temari) i una barra que s'omple amb el que estudies d'aquella part. Quan la completes, surt la marca ✓.", if: () => examLeft() > 0},
   {v: 'inici', s: '#expresBtn', nw: 11, t: 'Repàs exprés', d: "5 preguntes ràpides del que toca avui segons el pla i de la regió on més falles, amb algun error pendent. Ideal per als moments curts, com abans d'anar a entreno. També s'obre en tocar un avís d'en Pere."},
   {v: 'inici', s: '.today', t: "L'objectiu d'avui", d: "L'anell s'omple amb cada resposta fins a l'objectiu diari. Al costat tens la ratxa de dies, el percentatge d'encert i les targetes que toca repassar avui."},
-  {v: 'inici', s: 'NAV', t: 'La navegació', d: "Des d'aquí vas a Inici, Estudia (tots els modes), Fitxes (consulta ràpida), Temari (resum dels blocs 2, 3 i 4) i Progrés."},
+  {v: 'inici', s: 'NAV', t: 'La navegació', d: "Des d'aquí vas a Inici, Estudia (tots els modes), Fitxes (consulta ràpida), Esquemes (resums visuals interactius), Temari (resum dels blocs 2, 3 i 4) i Progrés."},
   {v: 'estudia', s: '.modes', t: "Els modes d'estudi", d: "Cada mode et fa treballar d'una manera diferent, segons tècniques d'estudi amb evidència. Ara te'ls ensenyo un per un."},
   {v: 'targetes', s: '.flash', t: 'Targetes', d: "Llegeix la pregunta, respon mentalment i toca la targeta per girar-la. Després marca «No ho sabia», «Dubtós» o «Ho sabia»: l'app te la tornarà a preguntar just abans que se t'oblidi."},
   {v: 'targetes', s: '#dk', t: 'Les baralles', d: "Tria què vols repassar: anatomia, imatges, proves musculars, patrons, proves especials o arrels. Pots activar-ne diverses alhora."},
@@ -3776,11 +4254,176 @@ function segInd(box, instant) {
   if (instant) { void ind.offsetWidth; ind.style.transition = ''; }
 }
 
+// ═════════════════ ESQUEMES ═════════════════
+// Pantalla «Esquemes» (llista d'esquemes; de moment només el de músculs) i l'esquema interactiu de músculs.
+const esqS = () => S.esq;
+const esqImg = m => IMGS[m.img || m.id] ? (m.img || m.id) : '';
+// Músculs de la teoria que no surten al resum de classe (es mostren a part, a cada regió)
+const esqExtra = r => (ESQ_REG.find(x => x.r === r)?.ext || []).map(mById).filter(Boolean).map(m => ({id: m.id, r, nom: m.nom, fx: m.id, extra: true,
+  o: m.o.split(' · '), i: m.i.split(' · '), a: m.f.split(/ · |; /).map(s => s.charAt(0).toUpperCase() + s.slice(1)), cli: m.tip}));
+const esqAll = () => ESQ_REG.flatMap(g => [...ESQ_MUS.filter(m => m.r === g.r), ...esqExtra(g.r)]);
+const esqNerve = m => m.n || [].concat(m.fx || []).map(mById).filter(Boolean).map(x => x.n).filter((v, i, a) => a.indexOf(v) === i).join(' · ') || '—';
+// Abreviatures tocables: <abbr data-t="…">ABD</abbr>
+const ESQ_RX = new RegExp('(^|[^\\p{L}\\p{N}/-])(' + Object.keys(ESQ_ABBR).sort((a, b) => b.length - a.length).join('|') + ')(?![\\p{L}\\p{N}])', 'gu');
+const abbrize = h => h.replace(/(^|[^\p{L}])D(\d{1,2})(?!\p{N})/gu, (_, p, n) => `${p}<abbr data-t="Vèrtebra dorsal (= T${n})">D${n}</abbr>`)
+  .replace(ESQ_RX, (_, p, k) => `${p}<abbr data-t="${esc(ESQ_ABBR[k])}">${k}</abbr>`);
+const esqLine = s => { const m = /^([^:]{1,30}):\s+(.+)$/.exec(s); return m ? `<li><b class="eq-lab">${abbrize(esc(m[1]))}</b> ${abbrize(esc(m[2]))}</li>` : `<li>${abbrize(esc(s))}</li>`; };
+const ESQ_ACT = [['flex', 'Flexió', /flexi|flexor/], ['ext', 'Extensió', /extensi|extensor/], ['abd', 'Abducció (ABD)', /\babd\b|abducci|abductor/], ['add', 'Adducció (ADD)', /\badd\b|adducci|adductor/],
+  ['ri', 'Rotació interna (RI)', /\bri\b|\brm\b|rotacio (interna|medial)/], ['re', 'Rotació externa (RE)', /\bre\b|\brl\b|rotacio (externa|lateral)/], ['pro', 'Pronació', /prona/], ['sup', 'Supinació', /supina/],
+  ['inv', 'Inversió', /inversi|inversor/], ['eve', 'Eversió', /eversi/], ['fd', 'Flexió dorsal', /flexio dorsal/], ['fp', 'Flexió plantar', /flexio plantar/],
+  ['est', 'Estabilitzador', /estabilitz|coapta/], ['insp', 'Respiració', /inspiraci|espiraci|respirat/], ['esc', "Moviments de l'escàpula", /escapula:|bascula|protracci|retracci/]];
+function esqCard(m) {
+  const fx = [].concat(m.fx || []), im = esqImg(m), k = !!esqS().k[m.id];
+  const row = (c, t, lines) => `<div class="eq-row ${c}"><div class="eq-k"><i></i>${t}</div><ul class="eq-v" tabindex="0">${lines.map(esqLine).join('')}</ul></div>`;
+  return `<details class="eq-card${k ? ' known' : ''}${m.extra ? ' extra' : ''}" data-id="${m.id}">
+   <summary><span class="eq-th">${im ? `<img src="${IMGS[im]}" alt="" decoding="async" loading="lazy">` : ''}</span>
+    <span class="eq-nm"><b>${esc(m.nom)}</b><small>${esc(m.a.join(' · ').replace(/^[A-ZÀ-Ú ]+: (.)/, (_, c) => c.toUpperCase()))}</small></span>
+    ${m.ull ? '<span class="eq-flag" title="Hi ha una diferència amb la bibliografia">!</span>' : ''}<span class="eq-ok" aria-label="${k ? 'Te\'l saps' : ''}">✓</span><span class="eq-chev" aria-hidden="true"></span></summary>
+   <div class="eq-in">
+    <div class="eq-grid">
+     ${im ? `<figure class="eq-fig"><img class="mimg" src="${IMGS[im]}" alt="${esc(m.nom)}, marcat en vermell" decoding="async" data-zoom="${im}"><span class="zhint" aria-hidden="true">⤢</span><figcaption>Toca la imatge per ampliar-la</figcaption></figure>` : ''}
+     <div class="eq-rows">${row('o', 'Origen', m.o)}${row('i', 'Inserció', m.i)}${row('a', m.extra ? 'Funció' : 'Acció', m.a)}${row('n', 'Innervació', [esqNerve(m)])}</div>
+    </div>
+    ${m.ull ? `<div class="eq-note ull"><b>Ull!</b><span>${abbrize(esc(m.ull))}</span></div>` : ''}
+    ${m.bib || m.cli ? `<details class="eq-more"><summary>Amplia: ${[m.bib && 'bibliografia', m.cli && 'clínica i apunts'].filter(Boolean).join(' i ')}</summary>
+      ${m.bib ? `<div class="eq-note bib"><b>Bibliografia</b><span>${abbrize(esc(m.bib))}</span></div>` : ''}${m.cli ? `<div class="eq-note cli"><b>Clínica i apunts</b><span>${abbrize(esc(m.cli))}</span></div>` : ''}</details>` : ''}
+    <div class="eq-foot"><button class="btn sm eq-know ${k ? 'good' : 'ghost'}" aria-pressed="${k}">${k ? '✓ Me\'l sé' : 'Me\'l sé'}</button>
+     ${fx.map(f => `<button class="btn ghost sm" data-fx="${f}">${fx.length > 1 || m.fx === 'adductors' ? `Fitxa: ${esc(mById(f).nom.replace(/ \(.*/, ''))}` : 'Fitxa i proves'} ›</button>`).join('')}</div>
+   </div></details>`;
+}
+function esqRing(n, t, size = 64) {
+  const r = size / 2 - 6, c = 2 * Math.PI * r, p = t ? n / t : 0;
+  return `<svg class="eq-ring" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" aria-hidden="true"><circle cx="${size / 2}" cy="${size / 2}" r="${r}" class="bg"/><circle cx="${size / 2}" cy="${size / 2}" r="${r}" class="fg" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - p)}" transform="rotate(-90 ${size / 2} ${size / 2})"/></svg>`;
+}
+// Mapa del cos per triar regió
+const ESQ_PINS = {raq: [180, 92, 'r', 70], esp: [128, 106, 'l', 106], col: [110, 182, 'l', 182], ma: [100, 252, 'l', 252], mal: [212, 262, 'r', 250], gen: [217, 335, 'r', 330], tur: [219, 398, 'r', 400]};
+function esqBody(cur) {
+  const pins = ESQ_REG.map(g => { const [x, y, side, ly] = ESQ_PINS[g.r], lx = side === 'l' ? -46 : 406, ex = side === 'l' ? 58 : 300;
+    return `<g class="pin${g.r === cur ? ' on' : ''}" data-r="${g.r}" tabindex="0" role="button" aria-label="${esc(g.nom)}"><path d="M${x} ${y} L${ex} ${ly}" class="lead"/><circle cx="${x}" cy="${y}" r="13" class="halo"/><circle cx="${x}" cy="${y}" r="6.5" class="dot"/><text x="${lx}" y="${ly + 4}" text-anchor="${side === 'l' ? 'start' : 'end'}">${esc(g.nom)}</text></g>`; }).join('');
+  return `<svg viewBox="-52 0 464 440" class="body eq-body" role="group" aria-label="Mapa del cos: tria una regió">
+   <defs><linearGradient id="eqskin" x1="0" x2="1"><stop offset="0" style="stop-color:var(--fig2)"/><stop offset=".55" style="stop-color:var(--fig)"/><stop offset="1" style="stop-color:var(--fig3)"/></linearGradient></defs>
+   <ellipse cx="180" cy="428" rx="70" ry="7" class="shadow"/>
+   <g class="fig" fill="url(#eqskin)" stroke="url(#eqskin)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M148 260 L143 335 L141 405" stroke-width="27" fill="none"/><path d="M212 260 L217 335 L219 405" stroke-width="27" fill="none"/>
+    <path d="M126 104 L110 182 L100 250" stroke-width="22" fill="none"/><ellipse cx="98" cy="266" rx="10" ry="15"/>
+    <path d="M234 104 L250 182 L260 250" stroke-width="22" fill="none"/><ellipse cx="262" cy="266" rx="10" ry="15"/>
+    <ellipse cx="134" cy="414" rx="17" ry="7"/><ellipse cx="226" cy="414" rx="17" ry="7"/>
+    <path d="M128 96 Q180 84 232 96 L224 150 Q214 200 218 236 Q222 262 206 272 L154 272 Q138 262 142 236 Q146 200 136 150 Z" stroke-width="6"/>
+    <rect x="168" y="66" width="24" height="30" rx="10" stroke-width="0"/><circle cx="180" cy="44" r="27" stroke-width="0"/></g>
+   <path d="M180 100 V250" class="spine"/>${pins}</svg>`;
+}
+VIEWS.esquemes = el => {
+  const all = esqAll(), n = all.filter(m => esqS().k[m.id]).length, p = Math.round(n / all.length * 100);
+  const art = ['deltoides', 'biceps', 'quadriceps'].filter(x => IMGS[x]).map((x, i) => `<img src="${IMGS[x]}" alt="" class="a${i}">`).join('');
+  el.innerHTML = `${head('Esquemes', "Resums visuals i interactius per repassar d'un cop d'ull.")}<div class="band pt0"><div class="esq-hub">
+   <a class="esq-tile" href="#esq-musculs"><span class="esq-art" aria-hidden="true">${art}</span>
+    <span class="esq-tt"><span class="tag soft">Esquema interactiu</span><b>Músculs</b><small>Origen, inserció i acció dels ${all.length} músculs, amb la imatge 3D de cadascun</small>
+     <span class="progressline" aria-hidden="true"><span data-w="${p}"></span></span><small class="esq-pp">${n ? `${n} de ${all.length} ja te'ls saps` : 'Comença per la regió que vulguis'}</small></span>
+    <span class="esq-go" aria-hidden="true">›</span></a>
+   <div class="esq-soon" aria-label="Espai per a futurs esquemes"><span class="esq-plus" aria-hidden="true">+</span><b>Aviat, més esquemes</b><small>Aquí aniran apareixent els propers.</small></div>
+  </div></div>`;
+};
+VIEWS['esq-musculs'] = el => {
+  const st = esqS(); let qs = '', act = '', open = new Set();
+  const all = esqAll();
+  el.innerHTML = `${head('Músculs: origen, inserció i acció', 'El resum de classe, contrastat amb la bibliografia i els apunts de teoria.')}
+  <div class="band pt0 eq-wrap">
+   <aside class="eq-side">
+    <div class="eq-hero"><div id="eqring"></div><div><b id="eqcount"></b><small>Marca «Me'l sé» quan te'l sàpigues</small></div></div>
+    <div class="eq-map" id="eqmap"></div>
+    <div class="eq-legend" aria-hidden="true"><span class="o"><i></i>Origen</span><span class="i"><i></i>Inserció</span><span class="a"><i></i>Acció</span><span class="n"><i></i>Innervació</span></div>
+   </aside>
+   <div class="eq-main">
+    <div class="eq-tools">
+     <div class="search eq-search"><input type="search" id="eqq" placeholder="Cerca: múscul, os, acció… (p. ex. trocànter)" aria-label="Cerca"></div>
+     <select id="eqact" aria-label="Filtra per acció"><option value="">Qui fa…? (totes les accions)</option>${ESQ_ACT.map(([k, t]) => `<option value="${k}">${t}</option>`).join('')}</select>
+     <div class="eq-btns">
+      <button class="btn sm eq-tg" id="eqrev" aria-pressed="${!!st.rev}" title="Amaga l'origen, la inserció i l'acció: toca per descobrir-los">${icon('eye')}<span>Repàs</span></button>
+      <button class="btn sm ghost" id="eqrnd" title="Obre un múscul a l'atzar amb les respostes amagades">🎲 <span>A l'atzar</span></button>
+      <button class="btn sm ghost" id="eqall"><span>Obre-ho tot</span></button>
+     </div>
+    </div>
+    <div class="chips eq-chips" id="eqchips" role="tablist"></div>
+    <div id="eqlist" class="eq-list${st.rev ? ' rev' : ''}"></div>
+    <p class="credit">${IMG_CREDIT}. Font: «Recordatori anatòmic musculatura» (apunts de classe), contrastat amb Moore, Netter, Kendall i Daniels. Les abreviatures subratllades es poden tocar.</p>
+   </div>
+  </div>`;
+  const list = $('#eqlist', el);
+  const actRx = () => ESQ_ACT.find(x => x[0] === act)?.[2];
+  const hit = m => (!qs || norm([m.nom, ...m.o, ...m.i, ...m.a, esqNerve(m), m.bib, m.cli, m.ull].join(' ')).includes(qs)) && (!act || actRx().test(norm([...m.a, m.bib || ''].join(' '))));
+  function head2() {
+    const n = all.filter(m => st.k[m.id]).length;
+    $('#eqring', el).innerHTML = esqRing(n, all.length);
+    $('#eqcount', el).textContent = `${n} de ${all.length} músculs`;
+    $('#eqchips', el).innerHTML = ESQ_REG.map(g => { const ms = all.filter(m => m.r === g.r), k = ms.filter(m => st.k[m.id]).length;
+      return `<button class="chip${g.r === st.r && !qs && !act ? ' on' : ''}" data-r="${g.r}" role="tab" aria-selected="${g.r === st.r}">${esc(g.nom)} <small>${k}/${ms.length}</small></button>`; }).join('');
+    $('#eqmap', el).innerHTML = esqBody(qs || act ? '' : st.r);
+  }
+  function draw(keepOpen) {
+    open = keepOpen ? new Set($$('.eq-card[open]', list).map(d => d.dataset.id)) : new Set();
+    head2();
+    const filt = qs || act;
+    const groups = ESQ_REG.filter(g => filt || g.r === st.r).map(g => {
+      const main = ESQ_MUS.filter(m => m.r === g.r && hit(m)), ext = esqExtra(g.r).filter(hit);
+      if (!main.length && !ext.length) return '';
+      const done = [...main, ...ext].filter(m => st.k[m.id]).length;
+      return `<section class="eq-grp"><header><h2>${esc(g.nom)}</h2><small>${filt ? `${main.length + ext.length} resultats` : `${esc(g.sub)} · ${done}/${main.length + ext.length} apresos`}</small></header>
+        ${main.map(esqCard).join('')}
+        ${ext.length ? `<details class="eq-extra"${filt ? ' open' : ''}><summary><b>També als apunts de teoria</b><small>${ext.length} músculs que no surten al resum de classe</small></summary>${ext.map(esqCard).join('')}</details>` : ''}</section>`;
+    }).join('');
+    list.innerHTML = groups || `<p class="empty">Cap múscul coincideix amb la cerca.<br><button class="btn ghost sm" id="eqclr">Esborra la cerca</button></p>`;
+    open.forEach(id => { const d = $(`.eq-card[data-id="${id}"]`, list); if (d) d.open = true; });
+    const c = $('#eqclr', list); if (c) c.onclick = () => { qs = ''; act = ''; $('#eqq', el).value = ''; $('#eqact', el).value = ''; draw(); };
+    $('#eqall span', el).textContent = 'Obre-ho tot';
+  }
+  const pickReg = r => { st.r = r; qs = ''; act = ''; $('#eqq', el).value = ''; $('#eqact', el).value = ''; save(); SFX.play('tap'); draw(); };
+  $('#eqchips', el).onclick = e => { const b = e.target.closest('[data-r]'); if (b) pickReg(b.dataset.r); };
+  $('#eqmap', el).onclick = e => { const g = e.target.closest('.pin'); if (g) pickReg(g.dataset.r); };
+  $('#eqmap', el).onkeydown = e => { const g = e.target.closest('.pin'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); pickReg(g.dataset.r); } };
+  $('#eqq', el).oninput = e => { qs = norm(e.target.value.trim()); draw(); };
+  $('#eqact', el).onchange = e => { act = e.target.value; SFX.play('tap'); draw(); };
+  $('#eqrev', el).onclick = e => { st.rev = !st.rev; save(); SFX.play('tap'); e.currentTarget.setAttribute('aria-pressed', st.rev); list.classList.toggle('rev', st.rev); $$('.eq-v.shown', list).forEach(v => v.classList.remove('shown')); $$('.eq-card', list).forEach(d => d.classList.remove('allshown', 'quiz')); };
+  $('#eqall', el).onclick = e => { const cards = $$('.eq-grp > .eq-card', list), any = cards.some(d => !d.open); cards.forEach(d => d.open = any); e.currentTarget.querySelector('span').textContent = any ? 'Tanca-ho tot' : 'Obre-ho tot'; };
+  $('#eqrnd', el).onclick = () => {
+    const pool = all.filter(hit).length ? all.filter(hit) : all, m = pick(pool.filter(x => !st.k[x.id]).length ? pool.filter(x => !st.k[x.id]) : pool);
+    if (!qs && !act) st.r = m.r; save(); draw();
+    const d = $(`.eq-card[data-id="${m.id}"]`, list); if (!d) return;
+    const ex = d.closest('.eq-extra'); if (ex) ex.open = true;
+    d.classList.add('quiz'); d.open = true; SFX.play('tap');
+    setTimeout(() => d.scrollIntoView({behavior: S.anim ? 'smooth' : 'auto', block: 'start'}), 60);
+  };
+  list.addEventListener('click', e => {
+    const ab = e.target.closest('abbr[data-t]');
+    if (ab) { e.preventDefault(); $$('abbr.on', list).forEach(x => x !== ab && x.classList.remove('on')); ab.classList.toggle('on'); return; }
+    const v = e.target.closest('.eq-v');
+    const card = e.target.closest('.eq-card');
+    if (v && card && (list.classList.contains('rev') || card.classList.contains('quiz')) && !v.classList.contains('shown')) {
+      v.classList.add('shown'); SFX.play('tap');
+      if ($$('.eq-v', card).every(x => x.classList.contains('shown'))) card.classList.add('allshown');
+      return;
+    }
+    const kb = e.target.closest('.eq-know');
+    if (kb && card) {
+      const id = card.dataset.id, on = !st.k[id];
+      if (on) st.k[id] = 1; else delete st.k[id]; save();
+      card.classList.toggle('known', on); kb.className = `btn sm eq-know ${on ? 'good' : 'ghost'}`; kb.setAttribute('aria-pressed', on); kb.textContent = on ? '✓ Me\'l sé' : 'Me\'l sé';
+      if (on) { SFX.play('ok'); toast(pick(['Un menys! 💪', 'Apuntat ✓', 'Molt bé! 🌟', 'Ja és teu 💛']), 4, 2200); } else SFX.play('tap');
+      head2(); const sm = card.closest('.eq-grp')?.querySelector('header small'); if (sm && !qs && !act) { const cs = $$('.eq-card', card.closest('.eq-grp')); sm.textContent = `${ESQ_REG.find(g => g.r === st.r).sub} · ${cs.filter(c => c.classList.contains('known')).length}/${cs.length} apresos`; }
+      return;
+    }
+    const fb = e.target.closest('[data-fx]');
+    if (fb) { const m = mById(fb.dataset.fx); S.ftab = 'mus'; S.fq = m.nom; S.fm = m.id; save(); location.hash = 'fitxes'; }
+  });
+  list.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('eq-v')) { e.preventDefault(); e.target.click(); } });
+  list.addEventListener('toggle', e => { const d = e.target; if (d.classList?.contains('eq-card') && d.open) SFX.play('tap'); }, true);
+  draw();
+};
+
 // ═════════════════ ARRENCADA ═════════════════
 applyPrefs();
 addEventListener('resize', () => $$('.seg').forEach(x => segInd(x, true)));
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', applyPrefs);
-const navItems = [['inici', 'Inici', 'home'], ['estudia', 'Estudia', 'study'], ['fitxes', 'Fitxes', 'muscle'], ['temari', 'Temari', 'book'], ['progres', 'Progrés', 'chart']];
+const navItems = [['inici', 'Inici', 'home'], ['estudia', 'Estudia', 'study'], ['fitxes', 'Fitxes', 'muscle'], ['esquemes', 'Esquemes', 'scheme'], ['temari', 'Temari', 'book'], ['progres', 'Progrés', 'chart']];
 $$('.nav').forEach(n => n.innerHTML = navItems.map(([v, t, i]) => `<a href="#${v}" data-v="${v}"><span class="ni">${icon(i)}</span><span>${t}</span></a>`).join(''));
 route();
 syncNotif();
@@ -3802,6 +4445,10 @@ const WEB = !NAT && /^https?:$/.test(location.protocol);
 const LSK = {checked: 'vd2-ota-checked', seen: 'vd2-build-seen'};
 const ls = {get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} }};
 const ST = {state: 'idle', latest: 0, ver: '', notes: [], msg: ''};
+// Icona de l'app (Android): l'APK només la pot canviar reinstal·lant-se. Si l'APK és d'abans del logo nou (versionCode < 19), s'ofereix l'APK nou un cop.
+const NINFO = (() => { try { return NAT ? JSON.parse(VD2.otaInfo()) : {}; } catch (x) { return {}; } })();
+const OLDICON = NAT && +NINFO.native > 0 && +NINFO.native < 19 && /^https:/.test(NINFO.url || '');
+const getApk = () => { try { VD2.openUrl(NINFO.url + 'VD2.apk'); } catch (x) {} };
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 
 // Ha arrencat bé: ho diem perquè no es descarti aquesta versió
@@ -3894,6 +4541,7 @@ async function check(manual) {
 const seen = +ls.get(LSK.seen) || 0;
 if (seen && seen < BUILD && NOTES.length) setTimeout(() => bar(`Actualitzada a la versió ${VER} 🎉`, NOTES.slice(0, 2).join(' · ')), 2500);
 ls.set(LSK.seen, String(BUILD));
+if (OLDICON && !ls.get('vd2-apkicon')) setTimeout(() => { if (document.querySelector('.otabar')) return; ls.set('vd2-apkicon', '1'); bar("Vols el logo nou a la icona?", "Instal·la l'app nova un cop (opcional; el progrés es manté)", 'Baixa-la', getApk); }, 13000);
 
 // Quan comprovar: en obrir (web/fitxer), cada 3 h si està oberta i quan torna la connexió. A Android ho fa el natiu en obrir;
 // aquí només mirem si ja hi ha una versió baixada esperant.
@@ -3914,6 +4562,7 @@ function boxHTML() {
   return `<div class="otrow"><div><b>Versió ${e(VER)}</b><div class="otst">Comprovada: ${ago}. ${e(stText())}</div></div>
     <div class="otrow">${ST.state === 'ready' ? '<button class="btn primary sm" id="otaGo">Actualitza</button>' : ''}<button class="btn ghost sm" id="otaChk">Comprova ara</button></div></div>
     <p class="otst">L'app s'actualitza sola quan hi ha connexió i continua funcionant igual sense. El progrés no es perd mai.</p>
+    ${OLDICON ? `<div class="otrow otaicon"><div><b>Icona nova de l'app</b><div class="otst">Per veure el logo nou a la pantalla d'inici del mòbil, instal·la l'app nova un cop. És opcional i el progrés es manté.</div></div><button class="btn ghost sm" id="otaApk">Baixa l'app nova</button></div>` : ''}
     ${NOTES.length ? `<details><summary>Novetats d'aquesta versió</summary><ul>${NOTES.map(n => `<li>${e(n)}</li>`).join('')}</ul></details>` : ''}`;
 }
 function renderBox() {
@@ -3921,6 +4570,7 @@ function renderBox() {
   b.innerHTML = boxHTML();
   const c = b.querySelector('#otaChk'); if (c) c.onclick = () => check(true);
   const g = b.querySelector('#otaGo'); if (g) g.onclick = apply;
+  const k = b.querySelector('#otaApk'); if (k) k.onclick = getApk;
 }
 function ensureBox() {
   if (location.hash.replace('#', '').split('/')[0] !== 'perfil' || document.getElementById('otaBox')) return;

@@ -1,13 +1,14 @@
 {
- "build": 131,
- "ver": "13.1",
+ "build": 140,
+ "ver": "14.0",
  "file": "app.html",
- "size": 4117282,
- "sha256": "5a8da3d710e4a282c7344172c7519d142b6927cd3b2c864ea8185404a3591a4c",
+ "size": 4494984,
+ "sha256": "f60fa6fc66914dedb15cce0e7f641a204bded29ef776e47a1619cef4e023e677",
  "minNative": 18,
  "apk": "VD2.apk",
  "notes": [
-  "Logo nou! 🎉",
-  "Primera actualització automàtica: ja no cal reinstal·lar res"
+  "Nova secció Esquemes: músculs amb origen, inserció, acció i imatge 3D",
+  "Mode repàs, cerca per acció i «Me'l sé» per portar el compte",
+  "Icona nova per a l'app d'Android (opcional, al Perfil)"
  ]
 }
