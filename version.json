@@ -1,0 +1,14 @@
+{
+ "build": 130,
+ "ver": "13.0",
+ "file": "app.html",
+ "size": 4039622,
+ "sha256": "c2600780b64564f515f3611ce4349861dd52c8ddddf8f3c03500f2da67edbfe6",
+ "minNative": 18,
+ "apk": "VD2.apk",
+ "notes": [
+  "Preguntes revisades una a una amb els apunts",
+  "Disseny més polit i animat",
+  "S'actualitza sola i funciona sense connexió"
+ ]
+}
