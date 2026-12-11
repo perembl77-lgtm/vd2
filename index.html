@@ -698,6 +698,11 @@ abbr[data-t].on::after{content:attr(data-t);display:inline;margin-left:5px;paddi
 .eq-card{scroll-margin-top:84px}@media (min-width:1000px){.eq-card{scroll-margin-top:16px}}
 .eq-list.rev .eq-v:not(.shown) li::before,.eq-card.quiz .eq-v:not(.shown) li::before{opacity:0}
 
+/* v14.1 · frases d'en Pere */
+.bubble .sweet{margin:7px 0 0;padding:8px 12px;border-radius:14px;background:var(--peach);color:var(--peachink);font:500 15px/1.4 Lexend,sans-serif}
+.bubble .sweet.pop{animation:sweetPop .45s cubic-bezier(.2,1.5,.4,1)}
+@keyframes sweetPop{from{transform:scale(.92);opacity:.3}to{transform:none;opacity:1}}
+
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -710,7 +715,7 @@ abbr[data-t].on::after{content:attr(data-t);display:inline;margin-left:5px;paddi
  </div>
 </div>
 <nav class="nav bottom" aria-label="Navegació"></nav>
-<script>window.__SW__ = true; window.__VD2_BUILD__ = 140; window.__VD2_VER__ = "14.0"; window.__VD2_OTA__ = "https://perembl77-lgtm.github.io/vd2/"; window.__VD2_NOTES__ = ["Nova secció Esquemes: músculs amb origen, inserció, acció i imatge 3D", "Mode repàs, cerca per acció i «Me'l sé» per portar el compte", "Icona nova per a l'app d'Android (opcional, al Perfil)"];</script>
+<script>window.__SW__ = true; window.__VD2_BUILD__ = 141; window.__VD2_VER__ = "14.1"; window.__VD2_OTA__ = "https://perembl77-lgtm.github.io/vd2/"; window.__VD2_NOTES__ = ["En Pere té frases noves per animar-te cada cop que obres l'app 💛", "Toca en Pere per sentir-ne una altra"];</script>
 <script type="text/plain" id="vd2app">const IMG = {"abd5":"img/abd5.webp","acp":"img/acp.webp","add_curt":"img/add_curt.webp","add_llarg":"img/add_llarg.webp","add_major":"img/add_major.webp","add_pol":"img/add_pol.webp","adductors":"img/adductors.webp","alp":"img/alp.webp","anconi":"img/anconi.webp","biceps":"img/biceps.webp","biceps_fem":"img/biceps_fem.webp","braquial":"img/braquial.webp","braquiorad":"img/braquiorad.webp","delt_ant":"img/delt_ant.webp","delt_mig":"img/delt_mig.webp","delt_post":"img/delt_post.webp","deltoides":"img/deltoides.webp","dorsal":"img/dorsal.webp","ecc":"img/ecc.webp","ecd":"img/ecd.webp","ecd_peu":"img/ecd_peu.webp","ecom":"img/ecom.webp","ecp":"img/ecp.webp","edm":"img/edm.webp","eld":"img/eld.webp","elev_esc":"img/elev_esc.webp","elh":"img/elh.webp","elp":"img/elp.webp","ercc":"img/ercc.webp","erector":"img/erector.webp","erlc":"img/erlc.webp","ext_index":"img/ext_index.webp","fc5":"img/fc5.webp","fcc":"img/fcc.webp","fch":"img/fch.webp","fcp":"img/fcp.webp","fld":"img/fld.webp","flh":"img/flh.webp","flp":"img/flp.webp","fpd":"img/fpd.webp","frc":"img/frc.webp","fsd":"img/fsd.webp","gastro":"img/gastro.webp","gl_maj":"img/gl_maj.webp","gl_men":"img/gl_men.webp","gl_mig":"img/gl_mig.webp","gracil":"img/gracil.webp","infra":"img/infra.webp","llarg_cap":"img/llarg_cap.webp","llarg_coll":"img/llarg_coll.webp","multifids":"img/multifids.webp","oblic_ext":"img/oblic_ext.webp","oblic_int":"img/oblic_int.webp","opon5":"img/opon5.webp","opon_pol":"img/opon_pol.webp","palmar_ll":"img/palmar_ll.webp","pect_maj":"img/pect_maj.webp","pect_men":"img/pect_men.webp","pectini":"img/pectini.webp","per_ant":"img/per_ant.webp","per_curt":"img/per_curt.webp","per_llarg":"img/per_llarg.webp","piriforme":"img/piriforme.webp","pron_quad":"img/pron_quad.webp","pron_rodo":"img/pron_rodo.webp","psoes":"img/psoes.webp","quad_lumb":"img/quad_lumb.webp","quadriceps":"img/quadriceps.webp","recte_abd":"img/recte_abd.webp","recte_ant":"img/recte_ant.webp","rodo_maj":"img/rodo_maj.webp","rodo_men":"img/rodo_men.webp","romb":"img/romb.webp","sartori":"img/sartori.webp","semiesp_cap":"img/semiesp_cap.webp","semimemb":"img/semimemb.webp","semitend":"img/semitend.webp","serrat":"img/serrat.webp","soli":"img/soli.webp","subesc":"img/subesc.webp","suboccip":"img/suboccip.webp","supinador":"img/supinador.webp","supra":"img/supra.webp","tfl":"img/tfl.webp","tib_ant":"img/tib_ant.webp","tib_post":"img/tib_post.webp","transvers":"img/transvers.webp","trap_inf":"img/trap_inf.webp","trap_mig":"img/trap_mig.webp","trap_sup":"img/trap_sup.webp","triceps":"img/triceps.webp","vastos":"img/vastos.webp"};
 // MÚSCULS: anatomia (contrastada amb Moore, Netter, Kendall i Daniels) + proves dels apunts FUB
 // reg: esp, col, ma, mal, gen, tur, cer, lum
@@ -2596,7 +2601,7 @@ const KEY = 'vd2-estudi-v1';
 const def = () => ({name: 'Marta', cards: {}, ans: 0, ok: 0, reg: {}, days: {}, errors: [], focus: [], best: {}, exams: [], lists: {},
   skin: 'turquesa', accent: '', mode: 'auto', anim: true, sound: true, goal: 40, buddy: true, cheer: true, cheerAt: 0, cheerDay: {d: '', n: 0}, exam: '2026-12-17', dayReg: {},
   lv: [], explain: 'all', autoNext: false, showImg: true, timer: true, combo: true, confetti: true, vib: true, vol: 2, nq: 0, fsize: 'm', corners: 'round', avatar: '',
-  hExam: true, hTip: true, hMeta: true, lvStat: {}, notif: true, nTrain: true, nWknd: true, nHour: 18, tourVer: 0, seen: {}, order: 'temari', esq: {k: {}, r: 'esp', rev: false}, sv: 4});
+  hExam: true, hTip: true, hMeta: true, lvStat: {}, notif: true, nTrain: true, nWknd: true, nHour: 18, tourVer: 0, seen: {}, order: 'temari', esq: {k: {}, r: 'esp', rev: false}, sw: [], sv: 4});
 const PREFS = ['name', 'skin', 'accent', 'mode', 'anim', 'sound', 'goal', 'buddy', 'cheer', 'joy', 'exam', 'planStart',
   'lv', 'explain', 'autoNext', 'showImg', 'timer', 'combo', 'confetti', 'vib', 'vol', 'nq', 'fsize', 'corners', 'avatar', 'hExam', 'hTip', 'hMeta', 'notif', 'nTrain', 'nWknd', 'nHour', 'tourVer', 'order'];
 // Compatibilitat: qualsevol progrés guardat per una versió anterior (o importat amb un codi) passa per aquí.
@@ -2627,6 +2632,7 @@ function migrate(o) {
   o.esq = Object.assign({k: {}, r: 'esp', rev: false}, o.esq);
   if (!o.esq.k || typeof o.esq.k !== 'object' || Array.isArray(o.esq.k)) o.esq.k = {};
   if (!ESQ_REG.some(g => g.r === o.esq.r)) o.esq.r = 'esp'; o.esq.rev = !!o.esq.rev;
+  if (!Array.isArray(o.sw)) o.sw = []; o.sw = o.sw.filter(i => Number.isInteger(i) && i >= 0);
   o.sv = 4; return o;
 }
 let S = def();
@@ -3533,7 +3539,7 @@ function buddyTips() {
   if ((S.tourVer || 0) < APPV && (S.tourDone || S.ans >= 20)) out.push({t: "He après coses noves! Vols que t'ensenyi només les novetats? És un minut.", a: 'tour-new', b: 'Veure les novetats'});
   if (S.notif && notifState() === 'ask') out.push({t: "Vols que et recordi de fer un repàs exprés de tant en tant? Com a molt un cop al dia, mai de nit, i entre setmana abans d'anar a entreno 💛", a: 'avisos', b: 'Activa els avisos'});
   const last = Object.keys(S.days).filter(d => d < today()).sort().pop(), away = last ? daysAgo(last) : 0;
-  if (!S.ans) out.push({t: "Hola, amor! Sóc en Pere, el teu nuvi 💛 Estudiaré amb tu: toca una part del meu cos per triar la regió, o comença amb unes targetes.", a: 'targetes', b: 'Comença'});
+  if (!S.ans) out.push({t: "Hola, carinyo! Sóc en Pere, el teu nuvi 💛 Estudiaré amb tu: toca una part del meu cos per triar la regió, o comença amb unes targetes.", a: 'targetes', b: 'Comença'});
   if (!S.tourDone && S.ans < 60) out.push({t: "Vols que t'ensenyi on és cada cosa? Fem un tour ràpid per l'app.", a: 'tour', b: 'Fes el tour'});
   if (away >= 3 && !td) out.push({t: `Feia ${away} dies que no estudiàvem! Tornem-hi suau, amb un repàs de targetes.`, a: 'targetes', b: 'Repassa'});
   if (due) out.push({t: `Tens ${due} ${due === 1 ? 'targeta' : 'targetes'} per repassar avui. És el que més rendeix: fes-les primer.`, a: 'targetes', b: 'Repassa-les'});
@@ -3550,7 +3556,33 @@ function buddyTips() {
   else out.push({t: td ? `Portes ${td} de ${goal} respostes avui. Un test de 10 i ja hi seràs més a prop.` : `Avui l'objectiu és de ${goal} respostes. Un test de 10 és un bon començament.`, a: 'test', b: 'Fes un test'});
   return out;
 }
-const BUD = {greeted: false, hidden: false, tip: 0, typed: ''};
+const BUD = {greeted: false, hidden: false, tip: 0, typed: '', sweet: ''};
+// Frases d'en Pere per animar-la en obrir l'app (v14.1). No es repeteixen fins que han sortit totes (S.sw guarda les que queden).
+// ok(): quan es pot dir (hora del dia, abans de l'examen…)
+const SWEET = [
+  {t: 'Ets la fisio més bonica de tota la FUB 💛'},
+  {t: 'Avui també ho petaràs, ho sé.'},
+  {t: 'Estic molt orgullós de tu, que ho sàpigues.'},
+  {t: 'Jo crec en tu cada dia, fins i tot quan tu no.'},
+  {t: 'Diuen que no cal ser perfecta, només constant… però tu ets totes dues coses 💛'},
+  {t: 'Respira, somriu i som-hi. Ho tens, carinyo.'},
+  {t: 'Cada targeta que fas és un pas més cap al 17 🎓', ok: () => examLeft() > 0},
+  {t: "Pensa en com et sentiràs en sortir de l'examen: genial.", ok: () => examLeft() >= 0},
+  {t: "Un cafè, una mica d'estudi i després un petó. Tracte fet?"},
+  {t: "Si et canses, para un moment: jo t'espero aquí 💛"},
+  {t: "Quan acabis l'examen, et convido a sopar. Ara, a estudiar 😘", ok: () => examLeft() > 0},
+  {t: 'Esmorzar i a menjar-se el temari, preciosa ☀️', ok: () => { const h = new Date().getHours(); return h >= 6 && h < 12; }},
+  {t: 'Ja és tard, carinyo: un repàs curtet i a dormir, que el cervell també estudia mentre dorms 🌙', ok: () => { const h = new Date().getHours(); return h >= 21 || h < 6; }}
+];
+function nextSweet() {
+  const okNow = i => { try { return !SWEET[i].ok || SWEET[i].ok(); } catch (e) { return false; } };
+  if (!Array.isArray(S.sw)) S.sw = [];
+  let q = S.sw.filter(i => SWEET[i] && okNow(i));
+  if (!q.length) { S.sw = shuffle(SWEET.map((_, i) => i)).filter(i => SWEET[i].t !== BUD.sweet); q = S.sw.filter(okNow); }   // ronda nova
+  if (!q.length) return BUD.sweet;
+  const i = q[0]; S.sw = S.sw.filter(x => x !== i); save();
+  return BUD.sweet = SWEET[i].t;
+}
 function wave(el) {
   const f = $('.fig', el); if (!f || !motionOK()) return;
   f.classList.remove('waving'); void f.getBoundingClientRect(); f.classList.add('waving');
@@ -3567,7 +3599,7 @@ function bubbleHTML(hi, tip) {
   const st = streak();
   return `<div class="bubble${BUD.greeted ? ' still' : ''}" role="status"><button class="x" aria-label="Amaga el missatge">✕</button>
     <b class="hi">${hi}, ${esc(S.name)}! ${new Date().getHours() < 20 && new Date().getHours() >= 6 ? '👋' : '🌙'}</b>${examLeft() > 1 && !S.hExam ? `<small class="streak">📅 Queden ${examLeft()} dies per a l'examen</small>` : ''}${st >= 3 ? `<small class="streak">Portes ${st} dies seguits 🔥</small>` : ''}
-    <p class="say"></p><div class="bact"><a class="btn primary sm" href="#${tip.a}"${tip.f ? ` data-f="${tip.f}"` : ''}>${esc(tip.b)}</a><button class="btn ghost sm" id="nxt">Una altra idea</button></div>${moodHTML(joyLevel())}</div>`;
+    <p class="sweet">${esc(BUD.sweet || nextSweet())}</p><p class="say"></p><div class="bact"><a class="btn primary sm" href="#${tip.a}"${tip.f ? ` data-f="${tip.f}"` : ''}>${esc(tip.b)}</a><button class="btn ghost sm" id="nxt">Una altra idea</button></div>${moodHTML(joyLevel())}</div>`;
 }
 
 // Missatges d'ànim: només de tant en tant (com a molt 3 al dia i un cada 12 minuts)
@@ -3644,7 +3676,7 @@ VIEWS.inici = el => {
   $('#allregs', el).onclick = () => { S.focus = []; save(); SFX.play('tap'); reroute(); };
   if (!S.buddy) return;
   const fig = $('.fig', el); fig.setAttribute('role', 'button'); fig.setAttribute('aria-label', 'Saluda en Pere');
-  fig.addEventListener('click', () => { BUD.hidden = false; BUD.tip++; SFX.play('tap'); if (!$('.bubble', el)) return reroute(); showTip(); wave(el); });
+  fig.addEventListener('click', () => { BUD.hidden = false; BUD.tip++; SFX.play('tap'); if (!$('.bubble', el)) return reroute(); const sw = $('.bubble .sweet', el); if (sw) { sw.textContent = nextSweet(); sw.classList.remove('pop'); void sw.offsetWidth; sw.classList.add('pop'); } showTip(); wave(el); });
   const b = $('.bubble', el); if (!b) return;
   const showTip = () => { const tp = tips[BUD.tip % tips.length]; const a = $('.bact a', b); a.href = '#' + tp.a; a.textContent = tp.b; if (tp.f) a.dataset.f = tp.f; else delete a.dataset.f; typeInto($('.say', b), tp.t); };
   typeInto($('.say', b), tips[BUD.tip % tips.length].t);
@@ -3721,7 +3753,7 @@ document.addEventListener('keydown', e => { if (location.hash === '#targetes' &&
 function peExplain(q, a, good) {
   const L = 'ABCD', raw = k => q.imgOpts ? (mById(q.opts[k])?.nom || '') : String(q.opts[k]);
   const lab = k => { const t = raw(k); return esc(t.length > 150 ? t.slice(0, 147) + '…' : t); };
-  const hi = good ? pick(['Molt bé! Mira per què:', 'Exacte! T\'ho explico:', 'Ho tens! La clau és aquesta:', 'Perfecte, amor. Fixa-t\'hi:'])
+  const hi = good ? pick(['Molt bé! Mira per què:', 'Exacte! T\'ho explico:', 'Ho tens! La clau és aquesta:', 'Perfecte, carinyo. Fixa-t\'hi:'])
     : pick(['Tranquil·la, t\'ho explico:', 'Aquesta enganya, mira:', 'Gairebé! Fixa-t\'hi:', 'No passa res, ara ja no se t\'oblidarà:']);
   const why = q.why || q.exp || '';
   let body;

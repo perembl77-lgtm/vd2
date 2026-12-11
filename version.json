@@ -1,14 +1,13 @@
 {
- "build": 140,
- "ver": "14.0",
+ "build": 141,
+ "ver": "14.1",
  "file": "app.html",
- "size": 4494984,
- "sha256": "f60fa6fc66914dedb15cce0e7f641a204bded29ef776e47a1619cef4e023e677",
+ "size": 4497338,
+ "sha256": "7c006c3c10965c401efaa4c926cc8387f8baa0d797dbb4eb400470d75ec89bf2",
  "minNative": 18,
  "apk": "VD2.apk",
  "notes": [
-  "Nova secció Esquemes: músculs amb origen, inserció, acció i imatge 3D",
-  "Mode repàs, cerca per acció i «Me'l sé» per portar el compte",
-  "Icona nova per a l'app d'Android (opcional, al Perfil)"
+  "En Pere té frases noves per animar-te cada cop que obres l'app 💛",
+  "Toca en Pere per sentir-ne una altra"
  ]
 }
