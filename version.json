@@ -1,13 +1,14 @@
 {
- "build": 141,
- "ver": "14.1",
+ "build": 142,
+ "ver": "14.2",
  "file": "app.html",
- "size": 4497338,
- "sha256": "7c006c3c10965c401efaa4c926cc8387f8baa0d797dbb4eb400470d75ec89bf2",
+ "size": 4722942,
+ "sha256": "8300ec7c64a2c847b8af380445cc53b31089270018ed79f461a0d0bd32e1a66d",
  "minNative": 18,
  "apk": "VD2.apk",
  "notes": [
-  "En Pere té frases noves per animar-te cada cop que obres l'app 💛",
-  "Toca en Pere per sentir-ne una altra"
+  "Nou: raquis dorsal a les fitxes i a l'esquema de músculs, amb imatges 3D",
+  "L'esquema separa el raquis cervical, dorsal i lumbar",
+  "ECOM: origen i inserció com als apunts de classe"
  ]
 }

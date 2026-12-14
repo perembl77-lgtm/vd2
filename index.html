@@ -702,6 +702,11 @@ abbr[data-t].on::after{content:attr(data-t);display:inline;margin-left:5px;paddi
 .bubble .sweet{margin:7px 0 0;padding:8px 12px;border-radius:14px;background:var(--peach);color:var(--peachink);font:500 15px/1.4 Lexend,sans-serif}
 .bubble .sweet.pop{animation:sweetPop .45s cubic-bezier(.2,1.5,.4,1)}
 @keyframes sweetPop{from{transform:scale(.92);opacity:.3}to{transform:none;opacity:1}}
+/* v14.2 · Raquis cervical/dorsal/lumbar: nota de la regió i «També hi actuen» */
+.eq-nota{margin:2px 0 14px;padding:11px 14px;border-radius:14px;background:var(--tealbg);border-left:3px solid var(--teal);font-size:14px;line-height:1.5}
+.eq-veu{margin:16px 0 22px;padding:12px 14px;border-radius:18px;border:1.5px dashed var(--line)}
+.eq-veu>b{display:block;font:600 15.5px Lexend,sans-serif}.eq-veu>small{color:var(--mute);font-size:13.5px}
+.eq-veu>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -715,10 +720,10 @@ abbr[data-t].on::after{content:attr(data-t);display:inline;margin-left:5px;paddi
  </div>
 </div>
 <nav class="nav bottom" aria-label="Navegació"></nav>
-<script>window.__SW__ = true; window.__VD2_BUILD__ = 141; window.__VD2_VER__ = "14.1"; window.__VD2_OTA__ = "https://perembl77-lgtm.github.io/vd2/"; window.__VD2_NOTES__ = ["En Pere té frases noves per animar-te cada cop que obres l'app 💛", "Toca en Pere per sentir-ne una altra"];</script>
-<script type="text/plain" id="vd2app">const IMG = {"abd5":"img/abd5.webp","acp":"img/acp.webp","add_curt":"img/add_curt.webp","add_llarg":"img/add_llarg.webp","add_major":"img/add_major.webp","add_pol":"img/add_pol.webp","adductors":"img/adductors.webp","alp":"img/alp.webp","anconi":"img/anconi.webp","biceps":"img/biceps.webp","biceps_fem":"img/biceps_fem.webp","braquial":"img/braquial.webp","braquiorad":"img/braquiorad.webp","delt_ant":"img/delt_ant.webp","delt_mig":"img/delt_mig.webp","delt_post":"img/delt_post.webp","deltoides":"img/deltoides.webp","dorsal":"img/dorsal.webp","ecc":"img/ecc.webp","ecd":"img/ecd.webp","ecd_peu":"img/ecd_peu.webp","ecom":"img/ecom.webp","ecp":"img/ecp.webp","edm":"img/edm.webp","eld":"img/eld.webp","elev_esc":"img/elev_esc.webp","elh":"img/elh.webp","elp":"img/elp.webp","ercc":"img/ercc.webp","erector":"img/erector.webp","erlc":"img/erlc.webp","ext_index":"img/ext_index.webp","fc5":"img/fc5.webp","fcc":"img/fcc.webp","fch":"img/fch.webp","fcp":"img/fcp.webp","fld":"img/fld.webp","flh":"img/flh.webp","flp":"img/flp.webp","fpd":"img/fpd.webp","frc":"img/frc.webp","fsd":"img/fsd.webp","gastro":"img/gastro.webp","gl_maj":"img/gl_maj.webp","gl_men":"img/gl_men.webp","gl_mig":"img/gl_mig.webp","gracil":"img/gracil.webp","infra":"img/infra.webp","llarg_cap":"img/llarg_cap.webp","llarg_coll":"img/llarg_coll.webp","multifids":"img/multifids.webp","oblic_ext":"img/oblic_ext.webp","oblic_int":"img/oblic_int.webp","opon5":"img/opon5.webp","opon_pol":"img/opon_pol.webp","palmar_ll":"img/palmar_ll.webp","pect_maj":"img/pect_maj.webp","pect_men":"img/pect_men.webp","pectini":"img/pectini.webp","per_ant":"img/per_ant.webp","per_curt":"img/per_curt.webp","per_llarg":"img/per_llarg.webp","piriforme":"img/piriforme.webp","pron_quad":"img/pron_quad.webp","pron_rodo":"img/pron_rodo.webp","psoes":"img/psoes.webp","quad_lumb":"img/quad_lumb.webp","quadriceps":"img/quadriceps.webp","recte_abd":"img/recte_abd.webp","recte_ant":"img/recte_ant.webp","rodo_maj":"img/rodo_maj.webp","rodo_men":"img/rodo_men.webp","romb":"img/romb.webp","sartori":"img/sartori.webp","semiesp_cap":"img/semiesp_cap.webp","semimemb":"img/semimemb.webp","semitend":"img/semitend.webp","serrat":"img/serrat.webp","soli":"img/soli.webp","subesc":"img/subesc.webp","suboccip":"img/suboccip.webp","supinador":"img/supinador.webp","supra":"img/supra.webp","tfl":"img/tfl.webp","tib_ant":"img/tib_ant.webp","tib_post":"img/tib_post.webp","transvers":"img/transvers.webp","trap_inf":"img/trap_inf.webp","trap_mig":"img/trap_mig.webp","trap_sup":"img/trap_sup.webp","triceps":"img/triceps.webp","vastos":"img/vastos.webp"};
+<script>window.__SW__ = true; window.__VD2_BUILD__ = 142; window.__VD2_VER__ = "14.2"; window.__VD2_OTA__ = "https://perembl77-lgtm.github.io/vd2/"; window.__VD2_NOTES__ = ["Nou: raquis dorsal a les fitxes i a l'esquema de músculs, amb imatges 3D", "L'esquema separa el raquis cervical, dorsal i lumbar", "ECOM: origen i inserció com als apunts de classe"];</script>
+<script type="text/plain" id="vd2app">const IMG = {"abd5":"img/abd5.webp","acp":"img/acp.webp","add_curt":"img/add_curt.webp","add_llarg":"img/add_llarg.webp","add_major":"img/add_major.webp","add_pol":"img/add_pol.webp","adductors":"img/adductors.webp","alp":"img/alp.webp","anconi":"img/anconi.webp","biceps":"img/biceps.webp","biceps_fem":"img/biceps_fem.webp","braquial":"img/braquial.webp","braquiorad":"img/braquiorad.webp","delt_ant":"img/delt_ant.webp","delt_mig":"img/delt_mig.webp","delt_post":"img/delt_post.webp","deltoides":"img/deltoides.webp","dorsal":"img/dorsal.webp","ecc":"img/ecc.webp","ecd":"img/ecd.webp","ecd_peu":"img/ecd_peu.webp","ecom":"img/ecom.webp","ecp":"img/ecp.webp","edm":"img/edm.webp","eld":"img/eld.webp","elev_esc":"img/elev_esc.webp","elh":"img/elh.webp","elp":"img/elp.webp","ercc":"img/ercc.webp","erector":"img/erector.webp","erector_dor":"img/erector_dor.webp","erlc":"img/erlc.webp","ext_index":"img/ext_index.webp","fc5":"img/fc5.webp","fcc":"img/fcc.webp","fch":"img/fch.webp","fcp":"img/fcp.webp","fld":"img/fld.webp","flh":"img/flh.webp","flp":"img/flp.webp","fpd":"img/fpd.webp","frc":"img/frc.webp","fsd":"img/fsd.webp","gastro":"img/gastro.webp","gl_maj":"img/gl_maj.webp","gl_men":"img/gl_men.webp","gl_mig":"img/gl_mig.webp","gracil":"img/gracil.webp","infra":"img/infra.webp","intercost":"img/intercost.webp","llarg_cap":"img/llarg_cap.webp","llarg_coll":"img/llarg_coll.webp","multifids":"img/multifids.webp","oblic_ext":"img/oblic_ext.webp","oblic_int":"img/oblic_int.webp","opon5":"img/opon5.webp","opon_pol":"img/opon_pol.webp","palmar_ll":"img/palmar_ll.webp","pect_maj":"img/pect_maj.webp","pect_men":"img/pect_men.webp","pectini":"img/pectini.webp","per_ant":"img/per_ant.webp","per_curt":"img/per_curt.webp","per_llarg":"img/per_llarg.webp","piriforme":"img/piriforme.webp","pron_quad":"img/pron_quad.webp","pron_rodo":"img/pron_rodo.webp","psoes":"img/psoes.webp","quad_lumb":"img/quad_lumb.webp","quadriceps":"img/quadriceps.webp","recte_abd":"img/recte_abd.webp","recte_ant":"img/recte_ant.webp","rodo_maj":"img/rodo_maj.webp","rodo_men":"img/rodo_men.webp","romb":"img/romb.webp","sartori":"img/sartori.webp","semiesp_cap":"img/semiesp_cap.webp","semimemb":"img/semimemb.webp","semitend":"img/semitend.webp","serrat":"img/serrat.webp","soli":"img/soli.webp","subesc":"img/subesc.webp","suboccip":"img/suboccip.webp","supinador":"img/supinador.webp","supra":"img/supra.webp","tfl":"img/tfl.webp","tib_ant":"img/tib_ant.webp","tib_post":"img/tib_post.webp","transv_dor":"img/transv_dor.webp","transvers":"img/transvers.webp","trap_inf":"img/trap_inf.webp","trap_mig":"img/trap_mig.webp","trap_sup":"img/trap_sup.webp","triceps":"img/triceps.webp","vastos":"img/vastos.webp"};
 // MÚSCULS: anatomia (contrastada amb Moore, Netter, Kendall i Daniels) + proves dels apunts FUB
-// reg: esp, col, ma, mal, gen, tur, cer, lum
+// reg: esp, col, ma, mal, gen, tur, cer, dor, lum
 // bm: {a:[PP,PF,Preses,Mov,MS?] valors 3-4-5, b:[PP,PF,Preses,Mov] valors 2-1-0}; ext:[PP,PF,Preses,Mov]
 const MUSCLES = [
 // ───────────── ESPATLLA ─────────────
@@ -1263,11 +1268,11 @@ const MUSCLES = [
  tip:"Fractura per avulsió de l'estiloide del 5è MTT en esquinços d'inversió (regla d'Ottawa del peu)."},
 // ───────────── RAQUIS CERVICAL ─────────────
 {id:"ecom",nom:"Esternocleidomastoidal (ECOM)",reg:"cer",
- o:"Cap esternal: cara anterior del manubri · Cap clavicular: terç medial de la clavícula",
- i:"Apòfisi mastoide i meitat lateral de la línia nucal superior",
+ o:"Apòfisi mastoide de l'os temporal (i meitat lateral de la línia nucal superior)",
+ i:"Cap esternal: manubri de l'estèrnum · Cap clavicular: part superior del 1/3 mig de la clavícula",
  f:"Unilateral: inclinació homolateral i rotació contralateral del cap · Bilateral: flexió del coll (i projecció anterior del cap); inspirador accessori",
  n:"Nervi accessori (XI) + rames C2-C3",
- tip:"Miotoma C2 = ECOM (apunts). Flexor superficial: compensa quan fallen els flexors profunds.",
+ tip:"Origen i inserció com als apunts de classe (mastoide → estèrnum i clavícula). Moore ho descriu a l'inrevés (origen al manubri i al 1/3 medial de la clavícula, inserció a la mastoide): a l'examen, segueix els apunts. Miotoma C2 = ECOM (apunts). Flexor superficial: compensa quan fallen els flexors profunds.",
  bm:{a:["DS a la llitera + rotació contralateral cervical","Bipedestació al cap del pacient","R: mà sobre el temporal (salvant l'orella). Fix no necessària","Elevació del cap + rotació contralateral"],
      b:["DS + rotació contralateral","Al cap del pacient","(2) desgrava ajudant l'elevació · (1-0) palpació de la base retroclavicular fins a la mastoide","Elevació del cap + rotació CL"]},
  ext:["DS amb el cap sobre la llitera, inclinació contralateral + rotació homolateral","Al cap del pacient","R: mà a la base del crani · Fix: mà sobre l'acromioclavicular","Inclinació contralateral + rotació homolateral"]},
@@ -1298,6 +1303,27 @@ const MUSCLES = [
  tip:"Prova 9: extensors cervicals (eix de moviment a C7) en quadrupèdia. El balanç muscular és el test global d'extensió del raquis cervical dels apunts.",
  bm:{a:["DP amb el cap fora de la llitera i els braços estirats al costat del cos","Bipedestació al costat del cap del pacient","R: mà a la zona parieto-occipital (l'altra mà a la barbeta per partir d'una posició de repòs)","Elevació del cap tot implicant una extensió cervical"],
      b:["DL a la llitera","Bipedestació al cap del pacient","(1-0) palpació dels erectors cervicals","Extensió cervical lliscant el cap per la llitera"]}},
+// ───────────── RAQUIS DORSAL ─────────────
+{id:"erector_dor",nom:"Erectors dorsals (iliocostal, longíssim i espinós toràcics)",reg:"dor",
+ o:"Iliocostal toràcic: angles de les 6 últimes costelles · Longíssim toràcic: tendó comú (sacre, cresta ilíaca i espinoses lumbars) i transverses lumbars · Espinós toràcic: espinoses de T11-L2",
+ i:"Iliocostal toràcic: angles de les 6 primeres costelles i transversa de C7 · Longíssim toràcic: transverses de T1-T12 i costelles entre el tubercle i l'angle · Espinós toràcic: espinoses de T1-T8",
+ f:"Bilateral: extensió del raquis dorsal (redreça la cifosi) i frenen la flexió · Unilateral: inclinació homolateral",
+ n:"Rames posteriors dels nervis espinals toràcics",
+ tip:"Balanç muscular: extensió del raquis en DP (R a la cara dorsal de les vèrtebres dorsals), la mateixa prova que als apunts de raquis lumbar. En la hipercifosi solen estar allargats i febles.",
+ bm:{a:["DP, braços al llarg del tronc, mans mirant a la superfície","BP a l'alçada dels malucs per fixar les EEII","Fix: EEII · R: cara dorsal de les vèrtebres dorsals","Extensió del tronc fins a elevar lleugerament el tòrax"],
+     b:["DL amb la columna lumbar flexionada, mans a la nuca","Igual","Fix EEII · palpació dorsal o lumbar","Extensió del tronc en el pla desgravat"]}},
+{id:"transv_dor",nom:"Transversoespinosos dorsals (semiespinós toràcic, multífids i rotadors)",reg:"dor",
+ o:"Apòfisis transverses de les vèrtebres dorsals (semiespinós toràcic: T6-T10)",
+ i:"Apòfisis espinoses de més amunt · Rotadors: 1-2 nivells per sobre · Multífids: 2-4 nivells · Semiespinós toràcic: 4-6 nivells (espinoses de C6-T4)",
+ f:"Estabilització segmentària (rotadors i multífids: estabilitzadors locals i propioceptius) · Bilateral: extensió · Unilateral: rotació contralateral",
+ n:"Rames posteriors dels nervis espinals toràcics",
+ tip:"Els rotadors estan més desenvolupats al raquis dorsal, on la rotació és el moviment més ampli (35º als apunts). Com els multífids lumbars, són sistema local: amb dolor s'inhibeixen."},
+{id:"intercost",nom:"Intercostals (externs i interns)",reg:"dor",
+ o:"Vora inferior de cada costella",
+ i:"Vora superior de la costella de sota",
+ f:"Externs: eleven les costelles (inspiració) · Interns: abaixen les costelles (espiració forçada) · Mantenen rígids els espais intercostals",
+ n:"Nervis intercostals T1-T11",
+ tip:"La caixa toràcica fa més rígid el raquis dorsal: per això la seva mobilitat segmentària és menor que la cervical i la lumbar (apunts). La neuràlgia intercostal és un dels dolors referits a descartar (red flags dorsals)."},
 // ───────────── RAQUIS LUMBAR / TRONC ─────────────
 {id:"quad_lumb",nom:"Quadrat lumbar",reg:"lum",
  o:"Llavi intern de la cresta ilíaca i lligament iliolumbar",
@@ -1362,7 +1388,11 @@ const ESQ_REG = [
  {r: 'mal', nom: 'Maluc', sub: 'Glutis, flexors i adductors', ext: []},
  {r: 'gen', nom: 'Genoll', sub: 'Quàdriceps i isquiosurals', ext: []},
  {r: 'tur', nom: 'Turmell i peu', sub: 'Compartiments de la cama i peu', ext: []},
- {r: 'raq', nom: 'Raquis', sub: 'Coll i lumbar', ext: ['llarg_coll', 'llarg_cap', 'suboccip', 'semiesp_cap', 'erector', 'multifids', 'recte_abd', 'oblic_ext', 'oblic_int', 'transvers']}
+ {r: 'cer', nom: 'Raquis cervical', sub: 'Coll i crani-cervical', ext: ['llarg_coll', 'llarg_cap', 'suboccip', 'semiesp_cap'], veu: ['trap_sup', 'elev_esc'],
+  nota: "Els apunts no valoren els escalens, el platisma, els hioïdals, els esplenis ni el longíssim del cap i del coll."},
+ {r: 'dor', nom: 'Raquis dorsal', sub: 'Extensors, rotadors i caixa toràcica', ext: ['erector_dor', 'transv_dor', 'intercost'], veu: ['trap_mig', 'trap_inf', 'romb', 'dorsal'],
+  nota: "El resum de classe no porta cap múscul propi del raquis dorsal: aquests surten de la bibliografia (Moore) i dels apunts de teoria. Els apunts no valoren el serrat posteroinferior ni el diafragma; el dorsal ample, el trapezi mig i inferior i els romboides ja es veuen a l'espatlla."},
+ {r: 'lum', nom: 'Raquis lumbar', sub: 'Quadrat lumbar, extensors i abdominals', ext: ['erector', 'multifids', 'recte_abd', 'oblic_ext', 'oblic_int', 'transvers']}
 ];
 const ESQ_MUS = [
 // ───────────── ESPATLLA ─────────────
@@ -1701,13 +1731,13 @@ const ESQ_MUS = [
  a: ["Pronador i ABD del peu", "Estabilitzador lateral"],
  cli: "En els esquinços d'inversió pot arrencar l'estiloide del 5è MTT (fractura per avulsió; regles d'Ottawa)."},
 // ───────────── RAQUIS ─────────────
-{id: 'ecom', r: 'raq', nom: 'Esternocleidomastoidal (ECOM)', fx: 'ecom',
+{id: 'ecom', r: 'cer', nom: 'Esternocleidomastoidal (ECOM)', fx: 'ecom',
  o: ["Apòfisi mastoide de l'os temporal"],
  i: ["Manubri de l'estèrnum i part superior del 1/3 mitjà de la clavícula"],
  a: ["Flexió, rotació contralateral i inclinació homolateral del cap", "Actua en la inspiració forçada"],
- ull: "El resum pren la mastoide com a origen. Moore ho descriu a l'inrevés: origen al manubri i al terç medial de la clavícula, i inserció a la mastoide.",
+ ull: "El resum pren la mastoide com a origen. Moore ho descriu a l'inrevés: origen al manubri i al terç medial de la clavícula, i inserció a la mastoide. A l'app (esquema i fitxa) seguim els apunts, que és com t'ho demanaran a l'examen.",
  cli: "Miotoma C2. És un flexor superficial que compensa quan fallen els flexors profunds."},
-{id: 'quad_lumb', r: 'raq', nom: 'Quadrat lumbar', fx: 'quad_lumb',
+{id: 'quad_lumb', r: 'lum', nom: 'Quadrat lumbar', fx: 'quad_lumb',
  o: ["Llavi intern de la cresta ilíaca i lligament iliolumbar"],
  i: ["12a costella i apòfisis costiformes de L1 a L4"],
  a: ["Depressió de les costelles (espiració)", "Flexió lateral de la columna vertebral"],
@@ -2631,6 +2661,7 @@ function migrate(o) {
   if (!o.esq || typeof o.esq !== 'object' || Array.isArray(o.esq)) o.esq = {};
   o.esq = Object.assign({k: {}, r: 'esp', rev: false}, o.esq);
   if (!o.esq.k || typeof o.esq.k !== 'object' || Array.isArray(o.esq.k)) o.esq.k = {};
+  if (o.esq.r === 'raq') o.esq.r = 'cer';   // v14.2: «Raquis» es divideix en cervical, dorsal i lumbar
   if (!ESQ_REG.some(g => g.r === o.esq.r)) o.esq.r = 'esp'; o.esq.rev = !!o.esq.rev;
   if (!Array.isArray(o.sw)) o.sw = []; o.sw = o.sw.filter(i => Number.isInteger(i) && i >= 0);
   o.sv = 4; return o;
@@ -4328,7 +4359,7 @@ function esqRing(n, t, size = 64) {
   return `<svg class="eq-ring" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" aria-hidden="true"><circle cx="${size / 2}" cy="${size / 2}" r="${r}" class="bg"/><circle cx="${size / 2}" cy="${size / 2}" r="${r}" class="fg" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - p)}" transform="rotate(-90 ${size / 2} ${size / 2})"/></svg>`;
 }
 // Mapa del cos per triar regió
-const ESQ_PINS = {raq: [180, 92, 'r', 70], esp: [128, 106, 'l', 106], col: [110, 182, 'l', 182], ma: [100, 252, 'l', 252], mal: [212, 262, 'r', 250], gen: [217, 335, 'r', 330], tur: [219, 398, 'r', 400]};
+const ESQ_PINS = {cer: [180, 80, 'r', 62], dor: [180, 150, 'r', 128], lum: [180, 226, 'r', 192], esp: [128, 106, 'l', 106], col: [110, 182, 'l', 182], ma: [100, 252, 'l', 252], mal: [212, 262, 'r', 250], gen: [217, 335, 'r', 330], tur: [219, 398, 'r', 400]};
 function esqBody(cur) {
   const pins = ESQ_REG.map(g => { const [x, y, side, ly] = ESQ_PINS[g.r], lx = side === 'l' ? -46 : 406, ex = side === 'l' ? 58 : 300;
     return `<g class="pin${g.r === cur ? ' on' : ''}" data-r="${g.r}" tabindex="0" role="button" aria-label="${esc(g.nom)}"><path d="M${x} ${y} L${ex} ${ly}" class="lead"/><circle cx="${x}" cy="${y}" r="13" class="halo"/><circle cx="${x}" cy="${y}" r="6.5" class="dot"/><text x="${lx}" y="${ly + 4}" text-anchor="${side === 'l' ? 'start' : 'end'}">${esc(g.nom)}</text></g>`; }).join('');
@@ -4399,9 +4430,13 @@ VIEWS['esq-musculs'] = el => {
       const main = ESQ_MUS.filter(m => m.r === g.r && hit(m)), ext = esqExtra(g.r).filter(hit);
       if (!main.length && !ext.length) return '';
       const done = [...main, ...ext].filter(m => st.k[m.id]).length;
+      // «També hi actuen»: músculs d'una altra regió que mouen aquesta (botó que hi salta)
+      const veu = filt ? [] : (g.veu || []).map(id => all.find(m => m.id === id)).filter(Boolean);
       return `<section class="eq-grp"><header><h2>${esc(g.nom)}</h2><small>${filt ? `${main.length + ext.length} resultats` : `${esc(g.sub)} · ${done}/${main.length + ext.length} apresos`}</small></header>
+        ${g.nota && !filt ? `<p class="eq-nota">${abbrize(esc(g.nota))}</p>` : ''}
         ${main.map(esqCard).join('')}
-        ${ext.length ? `<details class="eq-extra"${filt ? ' open' : ''}><summary><b>També als apunts de teoria</b><small>${ext.length} músculs que no surten al resum de classe</small></summary>${ext.map(esqCard).join('')}</details>` : ''}</section>`;
+        ${ext.length && !main.length ? ext.map(esqCard).join('') : ext.length ? `<details class="eq-extra"${filt ? ' open' : ''}><summary><b>També als apunts de teoria</b><small>${ext.length} músculs que no surten al resum de classe</small></summary>${ext.map(esqCard).join('')}</details>` : ''}
+        ${veu.length ? `<div class="eq-veu"><b>També hi actuen</b><small>Els tens a ${esc(ESQ_REG.find(x => x.r === veu[0].r).nom)}:</small><div>${veu.map(m => `<button class="chip" data-go="${m.id}">${esc(m.nom)} ›</button>`).join('')}</div></div>` : ''}</section>`;
     }).join('');
     list.innerHTML = groups || `<p class="empty">Cap múscul coincideix amb la cerca.<br><button class="btn ghost sm" id="eqclr">Esborra la cerca</button></p>`;
     open.forEach(id => { const d = $(`.eq-card[data-id="${id}"]`, list); if (d) d.open = true; });
@@ -4416,13 +4451,17 @@ VIEWS['esq-musculs'] = el => {
   $('#eqact', el).onchange = e => { act = e.target.value; SFX.play('tap'); draw(); };
   $('#eqrev', el).onclick = e => { st.rev = !st.rev; save(); SFX.play('tap'); e.currentTarget.setAttribute('aria-pressed', st.rev); list.classList.toggle('rev', st.rev); $$('.eq-v.shown', list).forEach(v => v.classList.remove('shown')); $$('.eq-card', list).forEach(d => d.classList.remove('allshown', 'quiz')); };
   $('#eqall', el).onclick = e => { const cards = $$('.eq-grp > .eq-card', list), any = cards.some(d => !d.open); cards.forEach(d => d.open = any); e.currentTarget.querySelector('span').textContent = any ? 'Tanca-ho tot' : 'Obre-ho tot'; };
+  // Obre un múscul (canviant de regió si cal) i hi fa scroll
+  const goTo = (m, quiz) => {
+    const d = $(`.eq-card[data-id="${m.id}"]`, list); if (!d) return;
+    const ex = d.closest('.eq-extra'); if (ex) ex.open = true;
+    if (quiz) d.classList.add('quiz'); d.open = true; SFX.play('tap');
+    setTimeout(() => d.scrollIntoView({behavior: S.anim ? 'smooth' : 'auto', block: 'start'}), 60);
+  };
   $('#eqrnd', el).onclick = () => {
     const pool = all.filter(hit).length ? all.filter(hit) : all, m = pick(pool.filter(x => !st.k[x.id]).length ? pool.filter(x => !st.k[x.id]) : pool);
     if (!qs && !act) st.r = m.r; save(); draw();
-    const d = $(`.eq-card[data-id="${m.id}"]`, list); if (!d) return;
-    const ex = d.closest('.eq-extra'); if (ex) ex.open = true;
-    d.classList.add('quiz'); d.open = true; SFX.play('tap');
-    setTimeout(() => d.scrollIntoView({behavior: S.anim ? 'smooth' : 'auto', block: 'start'}), 60);
+    goTo(m, true);
   };
   list.addEventListener('click', e => {
     const ab = e.target.closest('abbr[data-t]');
@@ -4443,6 +4482,8 @@ VIEWS['esq-musculs'] = el => {
       head2(); const sm = card.closest('.eq-grp')?.querySelector('header small'); if (sm && !qs && !act) { const cs = $$('.eq-card', card.closest('.eq-grp')); sm.textContent = `${ESQ_REG.find(g => g.r === st.r).sub} · ${cs.filter(c => c.classList.contains('known')).length}/${cs.length} apresos`; }
       return;
     }
+    const gb = e.target.closest('[data-go]');
+    if (gb) { const m = all.find(x => x.id === gb.dataset.go); if (m) { st.r = m.r; qs = ''; act = ''; $('#eqq', el).value = ''; $('#eqact', el).value = ''; save(); draw(); goTo(m); } return; }
     const fb = e.target.closest('[data-fx]');
     if (fb) { const m = mById(fb.dataset.fx); S.ftab = 'mus'; S.fq = m.nom; S.fm = m.id; save(); location.hash = 'fitxes'; }
   });
