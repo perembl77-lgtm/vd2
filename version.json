@@ -1,13 +1,13 @@
 {
- "build": 144,
- "ver": "14.4",
+ "build": 145,
+ "ver": "14.5",
  "file": "app.html",
- "size": 4734325,
- "sha256": "28e39a80f9da5dbf10d4d25a74048083b3b497f44d9cb9f5a58d78ce421bc839",
+ "size": 4742468,
+ "sha256": "e4d78c9a859dccf0a0250d5a6490a90b459d4e46801af412cc9098173aa07cb1",
  "minNative": 18,
  "apk": "VD2.apk",
  "notes": [
-  "Gran celebració en arribar a «orgullós de tu»: confeti, focs artificials, fanfàrria i vibració",
-  "Quan hi arribes, un botó per repetir la celebració sempre que vulguis"
+  "Quan en Pere està «orgullós de tu», hi ha una sorpresa amagada al Perfil 🤫",
+  "Vibració més forta a l'app d'Android (amb l'APK nou)"
  ]
 }

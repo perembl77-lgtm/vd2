@@ -708,7 +708,8 @@ abbr[data-t].on::after{content:attr(data-t);display:inline;margin-left:5px;paddi
 .eq-veu>b{display:block;font:600 15.5px Lexend,sans-serif}.eq-veu>small{color:var(--mute);font-size:13.5px}
 .eq-veu>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 /* v14.4 · Gran celebració «Orgullós de tu» */
-.mood .mparty{grid-column:1/-1;justify-self:start;margin-top:6px}
+.mood .mhint{grid-column:1/-1;justify-self:start;margin-top:6px;font-size:13px;font-weight:600;color:var(--teal2);text-decoration:none;animation:mhint 2.2s ease-in-out infinite}
+@keyframes mhint{50%{transform:translateX(4px)}}
 .party{position:fixed;inset:0;z-index:1200;display:grid;place-items:center;padding:20px;background:rgb(6 20 22/.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:pfade .35s ease-out}
 .party.out{opacity:0;transition:opacity .33s}
 .party .pcv{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none}
@@ -737,6 +738,38 @@ html.pshake body>*:not(.party){animation:pshake .55s cubic-bezier(.36,.07,.19,.9
 @keyframes ptitle{0%{opacity:0;transform:scale(.5)}100%{opacity:1;transform:none}}
 @keyframes pshake{10%,90%{transform:translate(-2px,1px) rotate(-.4deg)}20%,80%{transform:translate(4px,-2px) rotate(.6deg)}30%,50%,70%{transform:translate(-7px,2px) rotate(-.9deg)}40%,60%{transform:translate(7px,-1px) rotate(.9deg)}}
 @media (prefers-reduced-motion:reduce){.party *,.party{animation:none!important}}
+/* v14.5 · Botó misteriós del Perfil */
+.mystwrap{padding:0;background:none;border:0;box-shadow:none}
+.myst{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;gap:18px;width:100%;min-height:132px;padding:22px 26px;border:0;border-radius:26px;cursor:pointer;color:#fff;text-align:left;font:inherit;
+  background:linear-gradient(120deg,var(--teal),hsl(calc(var(--h) + 40) 70% 45%),var(--coral),#e0a100,var(--teal));background-size:320% 100%;
+  box-shadow:0 14px 34px -12px hsl(var(--h) 70% 30%/.7),inset 0 -6px 0 rgb(0 0 0/.18),inset 0 2px 0 rgb(255 255 255/.35);
+  animation:mstbg 6s linear infinite,mstglow 2.4s ease-in-out infinite;transition:transform .12s,box-shadow .12s;-webkit-tap-highlight-color:transparent}
+.myst:hover{transform:translateY(-2px) scale(1.01)}
+.myst:active{transform:translateY(4px) scale(.96);box-shadow:0 6px 16px -8px hsl(var(--h) 70% 30%/.7),inset 0 -2px 0 rgb(0 0 0/.18)}
+.myst:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.myst .mst-sh{position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 35%,rgb(255 255 255/.45) 50%,transparent 65%);transform:translateX(-100%);animation:mstsh 3.2s ease-in-out infinite}
+.myst .mst-ic{font-size:62px;line-height:1;filter:drop-shadow(0 6px 8px rgb(0 0 0/.3));animation:mstbob 1.8s ease-in-out infinite;transform-origin:50% 90%}
+.myst .mst-t{display:grid;gap:2px}.myst .mst-t b{font-size:34px;letter-spacing:.12em;text-shadow:0 3px 0 rgb(0 0 0/.2)}.myst .mst-t small{font-size:15px;opacity:.92}
+.myst .mst-sp{position:absolute;inset:0;pointer-events:none}
+.myst .mst-sp i{position:absolute;font-style:normal;color:#fff;opacity:0;animation:msttw 2.6s ease-in-out infinite}
+.myst .mst-sp i:nth-child(1){right:12%;top:16%;font-size:18px}.myst .mst-sp i:nth-child(2){right:28%;bottom:16%;font-size:13px;animation-delay:.5s}
+.myst .mst-sp i:nth-child(3){right:6%;bottom:30%;font-size:22px;animation-delay:1.1s}.myst .mst-sp i:nth-child(4){left:42%;top:10%;font-size:12px;animation-delay:1.6s}.myst .mst-sp i:nth-child(5){left:8%;bottom:10%;font-size:14px;animation-delay:2s}
+.myst.boom{animation:mstboom .5s cubic-bezier(.3,1.6,.5,1),mstbg 6s linear infinite}
+.myst.boom .mst-ic{animation:mstopen .5s cubic-bezier(.3,1.6,.5,1)}
+.myst.boom::after{content:"";position:absolute;left:60px;top:50%;width:20px;height:20px;margin:-10px;border-radius:50%;background:rgb(255 255 255/.7);animation:mstring .55s ease-out forwards;z-index:-1}
+.myst.locked{background:linear-gradient(120deg,hsl(var(--h) 12% 42%),hsl(var(--h) 14% 30%));animation:none;filter:saturate(.7)}
+.myst.locked .mst-ic{animation:mstsleep 3s ease-in-out infinite}.myst.locked .mst-sh,.myst.locked .mst-sp{display:none}
+.myst.nope{animation:pshake .5s cubic-bezier(.36,.07,.19,.97)}
+@keyframes mstbg{to{background-position:320% 0}}
+@keyframes mstglow{50%{box-shadow:0 18px 44px -10px hsl(var(--h) 80% 45%/.85),inset 0 -6px 0 rgb(0 0 0/.18),inset 0 2px 0 rgb(255 255 255/.35)}}
+@keyframes mstsh{0%,40%{transform:translateX(-100%)}80%,100%{transform:translateX(100%)}}
+@keyframes mstbob{0%,100%{transform:rotate(-6deg)}50%{transform:translateY(-6px) rotate(6deg)}}
+@keyframes msttw{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1.2) rotate(30deg)}}
+@keyframes mstboom{0%{transform:scale(.92)}40%{transform:scale(1.07)}100%{transform:none}}
+@keyframes mstopen{0%{transform:scale(1)}40%{transform:scale(1.5) rotate(-12deg)}100%{transform:scale(1)}}
+@keyframes mstring{to{transform:scale(30);opacity:0}}
+@keyframes mstsleep{50%{transform:translateY(3px) scale(.96)}}
+@media (prefers-reduced-motion:reduce){.myst,.myst *{animation:none!important}}
 
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -750,7 +783,7 @@ html.pshake body>*:not(.party){animation:pshake .55s cubic-bezier(.36,.07,.19,.9
  </div>
 </div>
 <nav class="nav bottom" aria-label="Navegació"></nav>
-<script>window.__SW__ = true; window.__VD2_BUILD__ = 144; window.__VD2_VER__ = "14.4"; window.__VD2_OTA__ = "https://perembl77-lgtm.github.io/vd2/"; window.__VD2_NOTES__ = ["Gran celebració en arribar a «orgullós de tu»: confeti, focs artificials, fanfàrria i vibració", "Quan hi arribes, un botó per repetir la celebració sempre que vulguis"];</script>
+<script>window.__SW__ = true; window.__VD2_BUILD__ = 145; window.__VD2_VER__ = "14.5"; window.__VD2_OTA__ = "https://perembl77-lgtm.github.io/vd2/"; window.__VD2_NOTES__ = ["Quan en Pere està «orgullós de tu», hi ha una sorpresa amagada al Perfil 🤫", "Vibració més forta a l'app d'Android (amb l'APK nou)"];</script>
 <script type="text/plain" id="vd2app">const IMG = {"abd5":"img/abd5.webp","acp":"img/acp.webp","add_curt":"img/add_curt.webp","add_llarg":"img/add_llarg.webp","add_major":"img/add_major.webp","add_pol":"img/add_pol.webp","adductors":"img/adductors.webp","alp":"img/alp.webp","anconi":"img/anconi.webp","biceps":"img/biceps.webp","biceps_fem":"img/biceps_fem.webp","braquial":"img/braquial.webp","braquiorad":"img/braquiorad.webp","delt_ant":"img/delt_ant.webp","delt_mig":"img/delt_mig.webp","delt_post":"img/delt_post.webp","deltoides":"img/deltoides.webp","dorsal":"img/dorsal.webp","ecc":"img/ecc.webp","ecd":"img/ecd.webp","ecd_peu":"img/ecd_peu.webp","ecom":"img/ecom.webp","ecp":"img/ecp.webp","edm":"img/edm.webp","eld":"img/eld.webp","elev_esc":"img/elev_esc.webp","elh":"img/elh.webp","elp":"img/elp.webp","ercc":"img/ercc.webp","erector":"img/erector.webp","erector_dor":"img/erector_dor.webp","erlc":"img/erlc.webp","ext_index":"img/ext_index.webp","fc5":"img/fc5.webp","fcc":"img/fcc.webp","fch":"img/fch.webp","fcp":"img/fcp.webp","fld":"img/fld.webp","flh":"img/flh.webp","flp":"img/flp.webp","fpd":"img/fpd.webp","frc":"img/frc.webp","fsd":"img/fsd.webp","gastro":"img/gastro.webp","gl_maj":"img/gl_maj.webp","gl_men":"img/gl_men.webp","gl_mig":"img/gl_mig.webp","gracil":"img/gracil.webp","infra":"img/infra.webp","intercost":"img/intercost.webp","llarg_cap":"img/llarg_cap.webp","llarg_coll":"img/llarg_coll.webp","multifids":"img/multifids.webp","oblic_ext":"img/oblic_ext.webp","oblic_int":"img/oblic_int.webp","opon5":"img/opon5.webp","opon_pol":"img/opon_pol.webp","palmar_ll":"img/palmar_ll.webp","pect_maj":"img/pect_maj.webp","pect_men":"img/pect_men.webp","pectini":"img/pectini.webp","per_ant":"img/per_ant.webp","per_curt":"img/per_curt.webp","per_llarg":"img/per_llarg.webp","piriforme":"img/piriforme.webp","pron_quad":"img/pron_quad.webp","pron_rodo":"img/pron_rodo.webp","psoes":"img/psoes.webp","quad_lumb":"img/quad_lumb.webp","quadriceps":"img/quadriceps.webp","recte_abd":"img/recte_abd.webp","recte_ant":"img/recte_ant.webp","rodo_maj":"img/rodo_maj.webp","rodo_men":"img/rodo_men.webp","romb":"img/romb.webp","sartori":"img/sartori.webp","semiesp_cap":"img/semiesp_cap.webp","semimemb":"img/semimemb.webp","semitend":"img/semitend.webp","serrat":"img/serrat.webp","soli":"img/soli.webp","subesc":"img/subesc.webp","suboccip":"img/suboccip.webp","supinador":"img/supinador.webp","supra":"img/supra.webp","tfl":"img/tfl.webp","tib_ant":"img/tib_ant.webp","tib_post":"img/tib_post.webp","transv_dor":"img/transv_dor.webp","transvers":"img/transvers.webp","trap_inf":"img/trap_inf.webp","trap_mig":"img/trap_mig.webp","trap_sup":"img/trap_sup.webp","triceps":"img/triceps.webp","vastos":"img/vastos.webp"};
 // MÚSCULS: anatomia (contrastada amb Moore, Netter, Kendall i Daniels) + proves dels apunts FUB
 // reg: esp, col, ma, mal, gen, tur, cer, dor, lum
@@ -2805,7 +2838,15 @@ const SFX = (() => {
 })();
 
 // Celebració breu en acabar bé una activitat (respecta "Animacions" i el mode de moviment reduït del sistema)
-const buzz = good => { if (S.vib && navigator.vibrate && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) try { navigator.vibrate(good ? 12 : [40, 60, 40]); } catch (e) {} };
+// Vibració: a l'APK nou (v14.5+) pel natiu (VD2.vibrate); si no, l'API web (Android). A l'iPhone no n'hi ha.
+const canVibe = () => !!((window.VD2 && window.VD2.vibrate) || navigator.vibrate);
+const vibe = p => {
+  if (!S.vib) return false; const a = [].concat(p);
+  try { if (window.VD2 && window.VD2.vibrate && window.VD2.vibrate(a.join(','))) return true; } catch (e) {}
+  if (navigator.vibrate && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) try { return navigator.vibrate(a); } catch (e) {}
+  return false;
+};
+const buzz = good => vibe(good ? 12 : [40, 60, 40]);
 function celebrate(big = true) {
   if (!motionOK() || !S.confetti) return;
   const cv = document.createElement('canvas'), W = innerWidth, H = innerHeight, dpr = Math.min(2, devicePixelRatio || 1);
@@ -3591,7 +3632,7 @@ function moodHTML(lv) {
   const pct = nx ? Math.min(100, Math.max(4, (pts - j.p) / (nx.p - j.p) * 100)) : 100;
   return `<div class="mood"><span class="me" aria-hidden="true">${j.e}</span><span class="mt">En Pere està <b>${j.n.toLowerCase()}</b>
     <small>${nx ? (nx.p - pts <= 1 ? `Amb 1 resposta més estarà «${nx.n.toLowerCase()}»` : `Amb unes ${nx.p - pts} respostes més estarà «${nx.n.toLowerCase()}»`) : "Ja està al màxim. Gràcies per estudiar tant!"}</small></span>
-    <span class="mbar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></span>${nx ? '' : '<button class="btn ghost sm mparty" data-party>🎉 Repeteix la celebració</button>'}</div>`;
+    <span class="mbar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></span>${nx || (S.myst && S.myst.found) ? '' : '<a class="mhint" href="#perfil">Psst… 🤫 potser hi ha alguna cosa al Perfil</a>'}</div>`;
 }
 // ═════ GRAN CELEBRACIÓ (v14.4): només en arribar a «Orgullós de tu» (una vegada), i després amb el botó «Repeteix la celebració» ═════
 // S.party = 1 quan ja s'ha fet la primera. Si arriba al nivell sense veure-la (p. ex. el nivell s'ha calculat en obrir l'Inici), surt igualment.
@@ -3610,22 +3651,21 @@ function party(first) {
     <h2 id="ptit">Orgullós de tu!</h2>
     <p class="pmsg">${first ? `${esc(S.name)}, ho has aconseguit: has arribat al nivell més alt. Estic molt orgullós de tu, carinyo 💛` : `Ho tornem a celebrar, ${esc(S.name)}! Perquè t'ho mereixes, carinyo 💛`}</p>
     <div class="pstats"><span><b>${S.ans.toLocaleString('ca')}</b><small>respostes</small></span><span><b>${days}</b><small>${days === 1 ? "dia d'estudi" : "dies d'estudi"}</small></span><span><b>${S.ans ? Math.round(S.ok / S.ans * 100) : 0}%</b><small>d'encert</small></span></div>
-    <div class="pact"><button class="btn primary" id="pok">Gràcies, Pere 💛</button>${first ? '' : '<button class="btn ghost" id="pagain">🎉 Una altra vegada</button>'}</div>
+    <div class="pact"><button class="btn primary" id="pok">Gràcies, Pere 💛</button></div>
   </div><canvas class="pcv" aria-hidden="true"></canvas>`;
   document.body.append(ov);
   const timers = [];
   let alive = true;
-  const close = () => { if (!alive) return; alive = false; timers.forEach(clearTimeout); ov.classList.add('out'); document.removeEventListener('keydown', key); setTimeout(() => ov.remove(), 350); };
+  const close = () => { if (!alive) return; alive = false; timers.forEach(clearTimeout); if (first) setTimeout(() => mystHint(true), 2600); ov.classList.add('out'); document.removeEventListener('keydown', key); setTimeout(() => ov.remove(), 350); };
   const key = e => { if (e.key === 'Escape') close(); };
   document.addEventListener('keydown', key);
   $('#pok', ov).onclick = close;
   ov.addEventListener('click', e => { if (e.target === ov || e.target.classList.contains('pglow')) close(); });
-  const ag = $('#pagain', ov); if (ag) ag.onclick = () => { close(); setTimeout(() => party(false), 380); };
   setTimeout(() => $('#pok', ov).focus({preventScroll: true}), 60);
   // So: fanfàrria + petards de focs artificials
   SFX.play('fanfare');
   // Vibració del mòbil (Android; a l'iPhone no n'hi ha i ho fa la pantalla)
-  if (S.vib && navigator.vibrate) try { navigator.vibrate([90, 60, 90, 60, 260, 140, 520]); } catch (e) {}
+  vibe([90, 60, 90, 60, 260, 140, 520]);
   // Tremolor de la pantalla, sincronitzat amb els cops de la fanfàrria
   const shake = () => { if (!mo || !alive) return; const c = $('.pcard', ov); c.classList.remove('shake'); void c.offsetWidth; c.classList.add('shake');
     document.documentElement.classList.remove('pshake'); void document.documentElement.offsetWidth; document.documentElement.classList.add('pshake'); setTimeout(() => document.documentElement.classList.remove('pshake'), 600); };
@@ -3663,7 +3703,52 @@ function party(first) {
     if (t < END) requestAnimationFrame(fr); else c.clearRect(0, 0, W, H);
   })(t0);
 }
-document.addEventListener('click', e => { if (e.target.closest('[data-party]')) { e.preventDefault(); party(false); } });
+// ═════ BOTÓ MISTERIÓS (v14.5): al Perfil, només quan en Pere ja està «Orgullós de tu». No diu què fa: en tocar-lo, torna la gran celebració.
+// Si el toca més de 2 vegades seguides (en 5 minuts), es bloqueja 20 minuts i en Pere li diu que es concentri a estudiar.
+const MYST_WIN = 5 * 60e3, MYST_LOCK = 20 * 60e3;
+const mystOn = () => S.party && joyLevel() >= JOY.length - 1;
+const mystLeft = () => Math.max(0, ((S.myst && S.myst.lock) || 0) - Date.now());
+const STUDY_NOW = [
+  "Ei, ei, carinyo! Tanta festa no 😄 Ara concentra't a estudiar i d'aquí a 20 minuts ho tornem a celebrar 💛",
+  "M'has gastat tot el confeti! 🎊 Concentra't a estudiar una estona i d'aquí a 20 minuts en tindré més.",
+  "La festa tanca 20 minuts: el DJ fa descans 🎧 Mentrestant, concentra't a estudiar, que tu pots 💛",
+  "Ja t'he vist, eh? 👀 Menys botó i més músculs! Concentra't a estudiar i d'aquí a 20 minuts, més festa 😘"
+];
+function mystHTML() {
+  if (!mystOn()) return '';
+  const left = mystLeft();
+  return `<section class="pset mystwrap"><button class="myst${left ? ' locked' : ''}" id="myst" aria-label="${left ? 'Botó misteriós: descansant' : 'Botó misteriós'}">
+    <span class="mst-sh" aria-hidden="true"></span><span class="mst-sp" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><i>✧</i><i>✦</i></span>
+    <span class="mst-ic" aria-hidden="true">${left ? '😴' : '🎁'}</span>
+    <span class="mst-t"><b>${left ? 'Zzz…' : '? ? ?'}</b><small>${left ? `Torna d'aquí a ${Math.ceil(left / 60e3)} min` : "Toca'm…"}</small></span></button></section>`;
+}
+function mystBind(el) {
+  const b = $('#myst', el); if (!b) return;
+  const tick = setInterval(() => { if (!b.isConnected) return clearInterval(tick); const was = b.classList.contains('locked'), left = mystLeft();
+    if (was && !left) { const w = b.closest('.mystwrap'); w.outerHTML = mystHTML(); mystBind(el); clearInterval(tick); }
+    else if (left) { const sm = $('.mst-t small', b); if (sm) sm.textContent = `Torna d'aquí a ${Math.ceil(left / 60e3)} min`; } }, 15e3);
+  b.addEventListener('click', () => {
+    const now = Date.now(), m = S.myst = S.myst || {}; m.found = 1; m.t = (m.t || []).filter(x => now - x < MYST_WIN);
+    const anim = c => { b.classList.remove('boom', 'nope'); void b.offsetWidth; b.classList.add(c); };
+    if (mystLeft()) { const n = Math.ceil(mystLeft() / 60e3); anim('nope'); vibe([30, 50, 30]); SFX.play('ko');
+      toast(pick([`Encara no, carinyo 😄 ${n === 1 ? 'Falta 1 minut' : `Falten ${n} minuts`}. Concentra't a estudiar, que ho estàs fent molt bé 💛`, `Eps! El confeti torna d'aquí a ${n === 1 ? '1 minut' : `${n} minuts`} 🎊 Mentrestant, concentra't a estudiar 😘`]), JOY.length - 1, 8000); return save(); }
+    if (m.t.length >= 2) {                                   // 3a vegada seguida: a estudiar!
+      m.lock = now + MYST_LOCK; m.t = []; save(); anim('nope'); vibe([60, 80, 60]); SFX.play('soft');
+      toast(pick(STUDY_NOW), JOY.length - 1, 9000);
+      setTimeout(() => { const w = b.closest('.mystwrap'); if (w) { w.outerHTML = mystHTML(); mystBind(el); } }, 700);
+      return;
+    }
+    m.t.push(now); save(); anim('boom'); vibe(35); SFX.play('flip');
+    setTimeout(() => party(false), 520);
+  });
+}
+// Avisos d'en Pere que hi ha alguna cosa al Perfil (fins que el troba): després de la 1a celebració i, com a molt un cop al dia, en obrir l'Inici
+function mystHint(force) {
+  if (!mystOn() || (S.myst && S.myst.found)) return;
+  const t = today(); if (!force && S.mystHint === t) return;
+  S.mystHint = t; save();
+  toast(pick(["Psst… 🤫 Potser hi ha alguna cosa al Perfil. Jo no he dit res!", "Has mirat el Perfil últimament? 👀 Diria que hi ha aparegut alguna cosa…", "Tinc un secret 🤫 És al Perfil, a dalt de tot. Però no et dic què és!"]), JOY.length - 1, 8000);
+}
 function levelUp(lv) {
   if (lv >= JOY.length - 1) return maybeParty();
   if (!S.buddy) return;
@@ -3677,6 +3762,7 @@ function buddyTips() {
   if (L === 0) out.push({t: `Avui és l'examen! Molta sort, ${S.name} 💛 Has estudiat molt: confia en tu. Si vols, un repàs exprés de 5 preguntes.`, a: 'expres', b: 'Repàs exprés'});
   else if (L === 1) out.push({t: "Demà és l'examen! Avui res de nou: repassa els errors i les targetes pendents, i a dormir d'hora 💛", a: 'errors', b: "Repàs d'errors", f: '*'});
   else if (pt) out.push({t: `${pt.kind === 'learn' ? `Avui toca ${planName(pt)}: comencem amb unes targetes i després un test.` : pt.kind === 'mock' ? "Avui toca simulacre complet, per veure com vas." : `Avui toca repassar ${planName(pt).replace('Repàs: ', '')}.`}`, a: pt.kind === 'mock' ? 'examen' : 'targetes', b: 'Som-hi', f: pt.regs.length ? pt.regs.join(',') : '*'});
+  if (mystOn() && !(S.myst && S.myst.found)) out.push({t: "Psst… 🤫 Potser hi ha alguna cosa amagada al Perfil, a dalt de tot. Jo no he dit res!", a: 'perfil', b: 'Vull veure-ho 👀'});
   if ((S.tourVer || 0) < APPV && (S.tourDone || S.ans >= 20)) out.push({t: "He après coses noves! Vols que t'ensenyi només les novetats? És un minut.", a: 'tour-new', b: 'Veure les novetats'});
   if (S.notif && notifState() === 'ask') out.push({t: "Vols que et recordi de fer un repàs exprés de tant en tant? Com a molt un cop al dia, mai de nit, i entre setmana abans d'anar a entreno 💛", a: 'avisos', b: 'Activa els avisos'});
   const last = Object.keys(S.days).filter(d => d < today()).sort().pop(), away = last ? daysAgo(last) : 0;
@@ -3816,6 +3902,7 @@ VIEWS.inici = el => {
   $$('.pin', el).forEach(p => { p.addEventListener('click', () => toggle(p.dataset.r)); p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(p.dataset.r); } }); });
   $('#allregs', el).onclick = () => { S.focus = []; save(); SFX.play('tap'); reroute(); };
   if (!S.party && joyLevel() >= JOY.length - 1) { const h = location.hash; setTimeout(() => { if (location.hash === h) maybeParty(); }, 1200); }
+  else if (mystOn() && !(S.myst && S.myst.found) && S.mystHint !== today()) { const h = location.hash; setTimeout(() => { if (location.hash === h && !$('.party')) mystHint(); }, 4000); }
   if (!S.buddy) return;
   const fig = $('.fig', el); fig.setAttribute('role', 'button'); fig.setAttribute('aria-label', 'Saluda en Pere');
   fig.addEventListener('click', () => { BUD.hidden = false; BUD.tip++; SFX.play('tap'); if (!$('.bubble', el)) return reroute(); const sw = $('.bubble .sweet', el); if (sw) { sw.textContent = nextSweet(); sw.classList.remove('pop'); void sw.offsetWidth; sw.classList.add('pop'); } showTip(); wave(el); });
@@ -4239,7 +4326,7 @@ VIEWS.progres = el => {
 VIEWS.perfil = el => {
   const tgl = (id, on, t, d) => `<label class="tgl"><span><b>${t}</b><small>${d}</small></span><input type="checkbox" role="switch" id="${id}" ${on ? 'checked' : ''}></label>`;
   const seg = (id, opts, cur) => `<div class="seg" id="${id}" role="group"><span class="seg-ind" aria-hidden="true"></span>${opts.map(([v, t]) => `<button data-v="${v}" aria-pressed="${String(v) === String(cur)}">${t}</button>`).join('')}</div>`;
-  el.innerHTML = `${head('Perfil i ajustos', 'Personalitza l\'app. Tot es guarda en aquest dispositiu.')}<div class="band pt0 prefs">
+  el.innerHTML = `${head('Perfil i ajustos', 'Personalitza l\'app. Tot es guarda en aquest dispositiu.')}<div class="band pt0 prefs">${mystHTML()}
    <section class="pset"><h2>Perfil</h2>
     <div class="prof"><span class="avatar big"><i></i></span><label>Nom<input id="nm" value="${esc(S.name)}" maxlength="30" autocomplete="off"></label></div>
     <label class="exd">Data de l'examen<input type="date" id="exd" value="${esc(S.exam || '')}"><small>${S.exam ? fmtD(S.exam) : 'Sense data'}</small></label>
@@ -4267,7 +4354,7 @@ VIEWS.perfil = el => {
     <label class="tgl"><span><b>Efectes de so</b><small>Sons suaus en encertar, fallar, girar targetes i acabar</small></span><input type="checkbox" role="switch" id="sn" ${S.sound ? 'checked' : ''}></label>
     <div class="vol"${S.sound ? '' : ' hidden'}><p class="lbl">Volum</p>${seg('vl', [[1, 'Baix'], [2, 'Mitjà'], [3, 'Alt']], S.vol)}</div>
     ${tgl('cf', S.confetti, 'Confeti de celebració', 'Quan treus molt bona nota o fas una ronda perfecta')}
-    ${'vibrate' in navigator ? tgl('vb', S.vib, 'Vibració', 'Una vibració curta quan falles (al mòbil)') : ''}</section>
+    ${canVibe() ? tgl('vb', S.vib, 'Vibració', 'Una vibració curta quan falles (al mòbil)') : ''}</section>
    <section class="pset"><h2>En Pere, el teu nuvi 💛</h2>
     <div class="pmood">${miniFace(joyLevel())}<span>Ara està <b>${JOY[joyLevel()].n.toLowerCase()}</b> ${JOY[joyLevel()].e}<small>Nivell ${joyLevel() + 1} de ${JOY.length}. Com més estudies, més content es posa (i mai es posa trist).</small></span></div>
     <label class="tgl"><span><b>Salutació i recomanacions</b><small>A l'inici en Pere et saluda i et proposa què estudiar segons el que ja has fet</small></span><input type="checkbox" role="switch" id="bd" ${S.buddy ? 'checked' : ''}></label>
@@ -4310,6 +4397,7 @@ VIEWS.perfil = el => {
   $('#lvp', el).append(lvChips());
   const bindT = (id, k, after) => { const x = $('#' + id, el); if (x) x.onchange = e => { S[k] = e.target.checked; save(); SFX.play('tap'); after && after(); }; };
   const bindS = (id, k, num, after) => { $('#' + id, el).onclick = e => { const b = e.target.closest('button'); if (!b) return; S[k] = num ? +b.dataset.v : b.dataset.v; save(); press(e.currentTarget, b.dataset.v); SFX.play('tap'); after && after(); }; };
+  mystBind(el);
   bindT('aut', 'autoNext'); bindT('img', 'showImg'); bindT('tmr', 'timer'); bindT('cmb', 'combo'); bindT('cf', 'confetti', () => S.confetti && celebrate(false)); bindT('vb', 'vib', () => buzz(false));
   bindT('he', 'hExam'); bindT('ht', 'hTip'); bindT('hm', 'hMeta');
   bindS('explain', 'explain'); bindS('ord', 'order'); bindS('nq', 'nq', true); bindS('vl', 'vol', true, () => SFX.play('ok'));
