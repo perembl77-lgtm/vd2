@@ -707,6 +707,36 @@ abbr[data-t].on::after{content:attr(data-t);display:inline;margin-left:5px;paddi
 .eq-veu{margin:16px 0 22px;padding:12px 14px;border-radius:18px;border:1.5px dashed var(--line)}
 .eq-veu>b{display:block;font:600 15.5px Lexend,sans-serif}.eq-veu>small{color:var(--mute);font-size:13.5px}
 .eq-veu>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+/* v14.4 · Gran celebració «Orgullós de tu» */
+.mood .mparty{grid-column:1/-1;justify-self:start;margin-top:6px}
+.party{position:fixed;inset:0;z-index:1200;display:grid;place-items:center;padding:20px;background:rgb(6 20 22/.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:pfade .35s ease-out}
+.party.out{opacity:0;transition:opacity .33s}
+.party .pcv{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none}
+.party .pglow{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,hsl(var(--h) 70% 55%/.45),transparent 58%);animation:pglow 2.4s ease-in-out infinite alternate}
+.pcard{position:relative;width:min(400px,100%);padding:26px 22px 22px;text-align:center;background:var(--card);color:var(--ink);border:2px solid var(--teal2);border-radius:28px;box-shadow:0 30px 80px -20px rgb(0 0 0/.6),0 0 0 6px hsl(var(--h) 60% 50%/.18);animation:ppop .7s cubic-bezier(.2,1.6,.35,1) both}
+.pcard .prays{position:absolute;left:50%;top:78px;width:340px;height:340px;margin:-170px 0 0 -170px;border-radius:50%;pointer-events:none;opacity:.55;background:repeating-conic-gradient(from 0deg,#ffd16655 0 10deg,transparent 10deg 22deg);-webkit-mask:radial-gradient(circle,#000 20%,transparent 68%);mask:radial-gradient(circle,#000 20%,transparent 68%);animation:pspin 14s linear infinite}
+.pcard .pface{position:relative;display:block;width:132px;height:132px;margin:-4px auto 6px;overflow:visible;animation:pbounce 1.1s cubic-bezier(.3,1.5,.5,1) .25s both,pfloat 2.6s ease-in-out 1.4s infinite}
+.pcard .pface .bt-h{fill:var(--fig)}
+.pcard .pkick{position:relative;margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.pcard h2{position:relative;margin:2px 0 8px;font-size:clamp(30px,8vw,40px);line-height:1.05;background:linear-gradient(90deg,var(--teal),var(--coral),#e0a100,var(--teal));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:pshine 3.5s linear infinite,ptitle .8s cubic-bezier(.2,1.6,.35,1) .45s both}
+.pcard .pmsg{position:relative;margin:0 0 14px;font-size:16px;line-height:1.45}
+.pcard .pstats{position:relative;display:flex;justify-content:center;gap:10px;margin:0 0 18px}
+.pcard .pstats span{flex:1;display:grid;padding:8px 4px;border-radius:14px;background:var(--tealbg);animation:ptitle .6s cubic-bezier(.2,1.6,.35,1) both}
+.pcard .pstats span:nth-child(1){animation-delay:.7s}.pcard .pstats span:nth-child(2){animation-delay:.85s}.pcard .pstats span:nth-child(3){animation-delay:1s}
+.pcard .pstats b{font-size:20px;color:var(--teal)}.pcard .pstats small{font-size:12px}
+.pcard .pact{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.pcard.shake{animation:pshake .55s cubic-bezier(.36,.07,.19,.97)}
+html.pshake body>*:not(.party){animation:pshake .55s cubic-bezier(.36,.07,.19,.97)}
+@keyframes pfade{from{opacity:0}}
+@keyframes pglow{from{opacity:.55;transform:scale(.95)}to{opacity:1;transform:scale(1.08)}}
+@keyframes ppop{0%{opacity:0;transform:scale(.4) rotate(-6deg)}100%{opacity:1;transform:none}}
+@keyframes pbounce{0%{transform:translateY(-120px) scale(.3);opacity:0}60%{opacity:1}100%{transform:none}}
+@keyframes pfloat{50%{transform:translateY(-7px) rotate(-3deg)}}
+@keyframes pspin{to{transform:rotate(360deg)}}
+@keyframes pshine{to{background-position:300% 0}}
+@keyframes ptitle{0%{opacity:0;transform:scale(.5)}100%{opacity:1;transform:none}}
+@keyframes pshake{10%,90%{transform:translate(-2px,1px) rotate(-.4deg)}20%,80%{transform:translate(4px,-2px) rotate(.6deg)}30%,50%,70%{transform:translate(-7px,2px) rotate(-.9deg)}40%,60%{transform:translate(7px,-1px) rotate(.9deg)}}
+@media (prefers-reduced-motion:reduce){.party *,.party{animation:none!important}}
 
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -720,7 +750,7 @@ abbr[data-t].on::after{content:attr(data-t);display:inline;margin-left:5px;paddi
  </div>
 </div>
 <nav class="nav bottom" aria-label="Navegació"></nav>
-<script>window.__SW__ = true; window.__VD2_BUILD__ = 143; window.__VD2_VER__ = "14.3"; window.__VD2_OTA__ = "https://perembl77-lgtm.github.io/vd2/"; window.__VD2_NOTES__ = ["En Pere arriba abans a «orgullós de tu»: ara només calen unes 100 respostes més després d'«enamorat de l'estudi»"];</script>
+<script>window.__SW__ = true; window.__VD2_BUILD__ = 144; window.__VD2_VER__ = "14.4"; window.__VD2_OTA__ = "https://perembl77-lgtm.github.io/vd2/"; window.__VD2_NOTES__ = ["Gran celebració en arribar a «orgullós de tu»: confeti, focs artificials, fanfàrria i vibració", "Quan hi arribes, un botó per repetir la celebració sempre que vulguis"];</script>
 <script type="text/plain" id="vd2app">const IMG = {"abd5":"img/abd5.webp","acp":"img/acp.webp","add_curt":"img/add_curt.webp","add_llarg":"img/add_llarg.webp","add_major":"img/add_major.webp","add_pol":"img/add_pol.webp","adductors":"img/adductors.webp","alp":"img/alp.webp","anconi":"img/anconi.webp","biceps":"img/biceps.webp","biceps_fem":"img/biceps_fem.webp","braquial":"img/braquial.webp","braquiorad":"img/braquiorad.webp","delt_ant":"img/delt_ant.webp","delt_mig":"img/delt_mig.webp","delt_post":"img/delt_post.webp","deltoides":"img/deltoides.webp","dorsal":"img/dorsal.webp","ecc":"img/ecc.webp","ecd":"img/ecd.webp","ecd_peu":"img/ecd_peu.webp","ecom":"img/ecom.webp","ecp":"img/ecp.webp","edm":"img/edm.webp","eld":"img/eld.webp","elev_esc":"img/elev_esc.webp","elh":"img/elh.webp","elp":"img/elp.webp","ercc":"img/ercc.webp","erector":"img/erector.webp","erector_dor":"img/erector_dor.webp","erlc":"img/erlc.webp","ext_index":"img/ext_index.webp","fc5":"img/fc5.webp","fcc":"img/fcc.webp","fch":"img/fch.webp","fcp":"img/fcp.webp","fld":"img/fld.webp","flh":"img/flh.webp","flp":"img/flp.webp","fpd":"img/fpd.webp","frc":"img/frc.webp","fsd":"img/fsd.webp","gastro":"img/gastro.webp","gl_maj":"img/gl_maj.webp","gl_men":"img/gl_men.webp","gl_mig":"img/gl_mig.webp","gracil":"img/gracil.webp","infra":"img/infra.webp","intercost":"img/intercost.webp","llarg_cap":"img/llarg_cap.webp","llarg_coll":"img/llarg_coll.webp","multifids":"img/multifids.webp","oblic_ext":"img/oblic_ext.webp","oblic_int":"img/oblic_int.webp","opon5":"img/opon5.webp","opon_pol":"img/opon_pol.webp","palmar_ll":"img/palmar_ll.webp","pect_maj":"img/pect_maj.webp","pect_men":"img/pect_men.webp","pectini":"img/pectini.webp","per_ant":"img/per_ant.webp","per_curt":"img/per_curt.webp","per_llarg":"img/per_llarg.webp","piriforme":"img/piriforme.webp","pron_quad":"img/pron_quad.webp","pron_rodo":"img/pron_rodo.webp","psoes":"img/psoes.webp","quad_lumb":"img/quad_lumb.webp","quadriceps":"img/quadriceps.webp","recte_abd":"img/recte_abd.webp","recte_ant":"img/recte_ant.webp","rodo_maj":"img/rodo_maj.webp","rodo_men":"img/rodo_men.webp","romb":"img/romb.webp","sartori":"img/sartori.webp","semiesp_cap":"img/semiesp_cap.webp","semimemb":"img/semimemb.webp","semitend":"img/semitend.webp","serrat":"img/serrat.webp","soli":"img/soli.webp","subesc":"img/subesc.webp","suboccip":"img/suboccip.webp","supinador":"img/supinador.webp","supra":"img/supra.webp","tfl":"img/tfl.webp","tib_ant":"img/tib_ant.webp","tib_post":"img/tib_post.webp","transv_dor":"img/transv_dor.webp","transvers":"img/transvers.webp","trap_inf":"img/trap_inf.webp","trap_mig":"img/trap_mig.webp","trap_sup":"img/trap_sup.webp","triceps":"img/triceps.webp","vastos":"img/vastos.webp"};
 // MÚSCULS: anatomia (contrastada amb Moore, Netter, Kendall i Daniels) + proves dels apunts FUB
 // reg: esp, col, ma, mal, gen, tur, cer, dor, lum
@@ -2758,7 +2788,15 @@ const SFX = (() => {
     flip: t => tone(560, t, .07, 'sine', .03, 760),
     tap: t => tone(820, t, .05, 'sine', .03),
     done: t => [523, 659, 784, 1047].forEach((f, k) => tone(f, t + k * .09, .26, 'sine', .05)),
-    soft: t => { tone(440, t, .18, 'sine', .04); tone(392, t + .12, .26, 'sine', .04); }
+    soft: t => { tone(440, t, .18, 'sine', .04); tone(392, t + .12, .26, 'sine', .04); },
+    // v14.4: fanfàrria de la gran celebració (sol-do-mi-sol… i acord final de do major amb trèmolo) i petards dels focs
+    fanfare: t => {
+      [[392, 0, .16], [523, .14, .16], [659, .28, .16], [784, .42, .34], [659, .78, .14], [784, .92, .7]].forEach(([f, d, l]) => { tone(f, t + d, l, 'triangle', .07); tone(f * 2, t + d, l * .8, 'sine', .02); });
+      [523, 659, 784, 1047].forEach(f => tone(f, t + 1.32, 1.5, 'triangle', .045));
+      tone(131, t + 1.32, 1.4, 'sine', .08); tone(98, t + .42, .3, 'sine', .07);
+      [0, 1, 2, 3, 4, 5].forEach(k => tone(1568 + k * 190, t + 1.5 + k * .07, .16, 'sine', .015));
+    },
+    pop: t => { tone(1100, t, .22, 'triangle', .05, 90); tone(2600 + Math.random() * 900, t + .05, .1, 'sine', .012); tone(3200 + Math.random() * 900, t + .12, .09, 'sine', .01); }
   };
   return {play(k) {
     if (!S.sound || !FX[k]) return;
@@ -3552,10 +3590,82 @@ function moodHTML(lv) {
   const j = JOY[lv], nx = JOY[lv + 1], pts = joyPts();
   const pct = nx ? Math.min(100, Math.max(4, (pts - j.p) / (nx.p - j.p) * 100)) : 100;
   return `<div class="mood"><span class="me" aria-hidden="true">${j.e}</span><span class="mt">En Pere està <b>${j.n.toLowerCase()}</b>
-    <small>${nx ? `Amb unes ${Math.max(1, nx.p - pts)} respostes més estarà «${nx.n.toLowerCase()}»` : "Ja està al màxim. Gràcies per estudiar tant!"}</small></span>
-    <span class="mbar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></span></div>`;
+    <small>${nx ? (nx.p - pts <= 1 ? `Amb 1 resposta més estarà «${nx.n.toLowerCase()}»` : `Amb unes ${nx.p - pts} respostes més estarà «${nx.n.toLowerCase()}»`) : "Ja està al màxim. Gràcies per estudiar tant!"}</small></span>
+    <span class="mbar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></span>${nx ? '' : '<button class="btn ghost sm mparty" data-party>🎉 Repeteix la celebració</button>'}</div>`;
 }
+// ═════ GRAN CELEBRACIÓ (v14.4): només en arribar a «Orgullós de tu» (una vegada), i després amb el botó «Repeteix la celebració» ═════
+// S.party = 1 quan ja s'ha fet la primera. Si arriba al nivell sense veure-la (p. ex. el nivell s'ha calculat en obrir l'Inici), surt igualment.
+function maybeParty() {
+  if (S.party || joyLevel() < JOY.length - 1) return;
+  S.party = 1; save(); party(true);
+}
+function party(first) {
+  if ($('.party')) return;
+  const mo = motionOK(), days = Object.keys(S.days).length;
+  const ov = document.createElement('div'); ov.className = 'party'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-labelledby', 'ptit');
+  ov.innerHTML = `<div class="pglow" aria-hidden="true"></div><div class="pcard">
+    <div class="prays" aria-hidden="true"></div>
+    <svg class="pface" viewBox="-4 -12 62 68" aria-hidden="true"><circle cx="27" cy="27" r="27" class="bt-h"/>${peFace(JOY.length - 1)}</svg>
+    <p class="pkick">🎓 Nivell màxim</p>
+    <h2 id="ptit">Orgullós de tu!</h2>
+    <p class="pmsg">${first ? `${esc(S.name)}, ho has aconseguit: has arribat al nivell més alt. Estic molt orgullós de tu, carinyo 💛` : `Ho tornem a celebrar, ${esc(S.name)}! Perquè t'ho mereixes, carinyo 💛`}</p>
+    <div class="pstats"><span><b>${S.ans.toLocaleString('ca')}</b><small>respostes</small></span><span><b>${days}</b><small>${days === 1 ? "dia d'estudi" : "dies d'estudi"}</small></span><span><b>${S.ans ? Math.round(S.ok / S.ans * 100) : 0}%</b><small>d'encert</small></span></div>
+    <div class="pact"><button class="btn primary" id="pok">Gràcies, Pere 💛</button>${first ? '' : '<button class="btn ghost" id="pagain">🎉 Una altra vegada</button>'}</div>
+  </div><canvas class="pcv" aria-hidden="true"></canvas>`;
+  document.body.append(ov);
+  const timers = [];
+  let alive = true;
+  const close = () => { if (!alive) return; alive = false; timers.forEach(clearTimeout); ov.classList.add('out'); document.removeEventListener('keydown', key); setTimeout(() => ov.remove(), 350); };
+  const key = e => { if (e.key === 'Escape') close(); };
+  document.addEventListener('keydown', key);
+  $('#pok', ov).onclick = close;
+  ov.addEventListener('click', e => { if (e.target === ov || e.target.classList.contains('pglow')) close(); });
+  const ag = $('#pagain', ov); if (ag) ag.onclick = () => { close(); setTimeout(() => party(false), 380); };
+  setTimeout(() => $('#pok', ov).focus({preventScroll: true}), 60);
+  // So: fanfàrria + petards de focs artificials
+  SFX.play('fanfare');
+  // Vibració del mòbil (Android; a l'iPhone no n'hi ha i ho fa la pantalla)
+  if (S.vib && navigator.vibrate) try { navigator.vibrate([90, 60, 90, 60, 260, 140, 520]); } catch (e) {}
+  // Tremolor de la pantalla, sincronitzat amb els cops de la fanfàrria
+  const shake = () => { if (!mo || !alive) return; const c = $('.pcard', ov); c.classList.remove('shake'); void c.offsetWidth; c.classList.add('shake');
+    document.documentElement.classList.remove('pshake'); void document.documentElement.offsetWidth; document.documentElement.classList.add('pshake'); setTimeout(() => document.documentElement.classList.remove('pshake'), 600); };
+  timers.push(setTimeout(shake, 380), setTimeout(shake, 1350));
+  if (!mo || !S.confetti) return;
+  // Confeti: dos canons des de baix, focs artificials i pluja des de dalt (~6 s)
+  const cv = $('.pcv', ov), W = innerWidth, H = innerHeight, dpr = Math.min(2, devicePixelRatio || 1);
+  cv.width = W * dpr; cv.height = H * dpr; const c = cv.getContext('2d'); c.scale(dpr, dpr);
+  const css = getComputedStyle(document.documentElement), cols = [css.getPropertyValue('--teal'), css.getPropertyValue('--coral'), '#ffd166', '#f8d3b4', css.getPropertyValue('--teal2'), '#ff8fab', '#ffffff'];
+  const P = [], col = () => cols[rnd(cols.length)];
+  const piece = (x, y, vx, vy, o = {}) => P.push(Object.assign({x, y, vx, vy, r: Math.random() * 7 + 5, a: Math.random() * 6, va: (Math.random() - .5) * .35, sh: rnd(10) < 2 ? 2 : rnd(2), col: col(), life: 0, g: .26, drag: .985}, o));
+  const cannon = (x, dir) => { for (let k = 0; k < 85; k++) { const ang = (-90 + dir * (18 + Math.random() * 30)) * Math.PI / 180, sp = 13 + Math.random() * 11; piece(x, H + 10, Math.cos(ang) * sp, Math.sin(ang) * sp); } };
+  const firework = () => { if (!alive) return; const x = W * (.18 + Math.random() * .64), y = H * (.12 + Math.random() * .28), fc = col(); SFX.play('pop');
+    for (let k = 0; k < 56; k++) { const ang = k / 56 * Math.PI * 2, sp = 3.2 + Math.random() * 2.6; piece(x, y, Math.cos(ang) * sp, Math.sin(ang) * sp, {sh: 3, r: 2.6, col: fc, g: .06, drag: .965, fade: 1.3}); } };
+  cannon(-10, 1); cannon(W + 10, -1);
+  [700, 1300, 1900, 2600, 3300].forEach(t => timers.push(setTimeout(firework, t)));
+  timers.push(setTimeout(() => { if (alive) { SFX.play('pop'); cannon(-10, 1); cannon(W + 10, -1); } }, 2300));
+  const t0 = performance.now(), END = 6.2;
+  const heart = (r) => { c.beginPath(); c.moveTo(0, r * .6); c.bezierCurveTo(-r * 1.6, -r * .4, -r * .5, -r * 1.5, 0, -r * .5); c.bezierCurveTo(r * .5, -r * 1.5, r * 1.6, -r * .4, 0, r * .6); c.fill(); };
+  (function fr(now) {
+    if (!alive || !ov.isConnected) return;
+    const t = (now - t0) / 1000; c.clearRect(0, 0, W, H);
+    if (t < 4.2 && P.length < 700) for (let k = 0; k < 3; k++) piece(Math.random() * W, -12, (Math.random() - .5) * 2, Math.random() * 2 + 1, {g: .05, drag: .99});
+    for (let k = P.length - 1; k >= 0; k--) {
+      const p = P[k]; p.life += 1 / 60; p.vy += p.g; p.vx *= p.drag; p.vy *= p.drag > .98 ? 1 : p.drag; p.x += p.vx; p.y += p.vy; p.a += p.va;
+      const al = p.fade ? Math.max(0, 1 - p.life / p.fade) : Math.min(1, (END - t) / 1.2);
+      if (p.y > H + 30 || al <= 0) { P.splice(k, 1); continue; }
+      c.save(); c.globalAlpha = al; c.translate(p.x, p.y); c.rotate(p.a); c.fillStyle = p.col;
+      if (p.sh === 3) { c.shadowColor = p.col; c.shadowBlur = 8; c.beginPath(); c.arc(0, 0, p.r, 0, 7); c.fill(); }
+      else if (p.sh === 2) heart(p.r * .75);
+      else if (p.sh === 1) { c.beginPath(); c.arc(0, 0, p.r / 2.4, 0, 7); c.fill(); }
+      else c.fillRect(-p.r / 2, -p.r / 4, p.r, p.r / 2);
+      c.restore();
+    }
+    if (t < END) requestAnimationFrame(fr); else c.clearRect(0, 0, W, H);
+  })(t0);
+}
+document.addEventListener('click', e => { if (e.target.closest('[data-party]')) { e.preventDefault(); party(false); } });
 function levelUp(lv) {
+  if (lv >= JOY.length - 1) return maybeParty();
   if (!S.buddy) return;
   toast(`En Pere ara està «${JOY[lv].n.toLowerCase()}» ${JOY[lv].e} Gràcies per estudiar tant, ${S.name}!`, lv, 7000);
   SFX.play('done'); celebrate(false);
@@ -3705,6 +3815,7 @@ VIEWS.inici = el => {
   const toggle = r => { S.focus = S.focus.includes(r) ? S.focus.filter(x => x !== r) : [...S.focus, r]; save(); SFX.play('tap'); reroute(); };
   $$('.pin', el).forEach(p => { p.addEventListener('click', () => toggle(p.dataset.r)); p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(p.dataset.r); } }); });
   $('#allregs', el).onclick = () => { S.focus = []; save(); SFX.play('tap'); reroute(); };
+  if (!S.party && joyLevel() >= JOY.length - 1) { const h = location.hash; setTimeout(() => { if (location.hash === h) maybeParty(); }, 1200); }
   if (!S.buddy) return;
   const fig = $('.fig', el); fig.setAttribute('role', 'button'); fig.setAttribute('aria-label', 'Saluda en Pere');
   fig.addEventListener('click', () => { BUD.hidden = false; BUD.tip++; SFX.play('tap'); if (!$('.bubble', el)) return reroute(); const sw = $('.bubble .sweet', el); if (sw) { sw.textContent = nextSweet(); sw.classList.remove('pop'); void sw.offsetWidth; sw.classList.add('pop'); } showTip(); wave(el); });

@@ -1,12 +1,13 @@
 {
- "build": 143,
- "ver": "14.3",
+ "build": 144,
+ "ver": "14.4",
  "file": "app.html",
- "size": 4722880,
- "sha256": "dea4e15214b79dde9d531dc4bf782b655527b8f4f2afd3ff074399173bf232d3",
+ "size": 4734325,
+ "sha256": "28e39a80f9da5dbf10d4d25a74048083b3b497f44d9cb9f5a58d78ce421bc839",
  "minNative": 18,
  "apk": "VD2.apk",
  "notes": [
-  "En Pere arriba abans a «orgullós de tu»: ara només calen unes 100 respostes més després d'«enamorat de l'estudi»"
+  "Gran celebració en arribar a «orgullós de tu»: confeti, focs artificials, fanfàrria i vibració",
+  "Quan hi arribes, un botó per repetir la celebració sempre que vulguis"
  ]
 }
